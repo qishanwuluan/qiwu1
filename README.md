@@ -34,7 +34,8 @@
 
 ## 源码与下载
 
-- **完整整合包**　见本仓库的 [Releases](https://github.com/qishanwuluan/qiwu1/releases)。安装包 `失乐园后-1.0.zip` 共 5,200,318,855 字节，拆成 9 个分卷放到 Release：`AfterParadise-1.0.zip.001` ～ `AfterParadise-1.0.zip.009`（前 8 个各 600,000,000 字节，第 9 个 400,318,855 字节；GitHub 附件名不支持中文，所以分卷用英文名，合出来的文件仍是 `失乐园后-1.0.zip`）。把 9 个文件下载到同一文件夹后，用 7-Zip 打开 `AfterParadise-1.0.zip.001` 解压即可；也可以执行下面的命令合并成一个 zip 再解压：
+- **独立安装包（推荐）**　见 [Release v1.0-installer](https://github.com/qishanwuluan/qiwu1/releases/tag/v1.0-installer)。把 `AfterParadise-1.0-Setup.exe` 与全部 `AfterParadise-1.0-Setup-1.bin` ～ `AfterParadise-1.0-Setup-11.bin`（共 12 个文件，约 5.61 GB）下载到同一文件夹，双击 `AfterParadise-1.0-Setup.exe` 按中文向导安装即可：默认装到 `%LOCALAPPDATA%\Programs\失乐园后 1.0`，无需管理员权限，可自选目录，自动创建开始菜单项、桌面快捷方式（可选）和卸载程序；安装完成后双击桌面或开始菜单里的「失乐园后 1.0」（`失乐园后.exe`，无命令行窗口）即可启动。安装前需接受二创 / 非商业声明，各文件 SHA-256 见 Release 页面（另附 `AfterParadise-1.0-Setup-SHA256SUMS.txt`）。
+- **完整整合包（压缩包分卷版）**　见 [Release v1.0](https://github.com/qishanwuluan/qiwu1/releases/tag/v1.0)，内容与安装包版一致，只是不含无窗口启动器。安装包 `失乐园后-1.0.zip` 共 5,200,318,855 字节，拆成 9 个分卷放到 Release：`AfterParadise-1.0.zip.001` ～ `AfterParadise-1.0.zip.009`（前 8 个各 600,000,000 字节，第 9 个 400,318,855 字节；GitHub 附件名不支持中文，所以分卷用英文名，合出来的文件仍是 `失乐园后-1.0.zip`）。把 9 个文件下载到同一文件夹后，用 7-Zip 打开 `AfterParadise-1.0.zip.001` 解压即可；也可以执行下面的命令合并成一个 zip 再解压：
 
   ```bat
   copy /b AfterParadise-1.0.zip.001+AfterParadise-1.0.zip.002+AfterParadise-1.0.zip.003+AfterParadise-1.0.zip.004+AfterParadise-1.0.zip.005+AfterParadise-1.0.zip.006+AfterParadise-1.0.zip.007+AfterParadise-1.0.zip.008+AfterParadise-1.0.zip.009 失乐园后-1.0.zip
