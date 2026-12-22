@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark"><meta name="session" content="%%TOKEN%%">
+<title>失乐园后 1.0</title>
+<link rel="icon" href="/mark.svg"><link rel="stylesheet" href="/style.css"><link rel="stylesheet" href="/panels.css">
+<link rel="stylesheet" href="/book.css"><script defer src="/mind.js"></script><script defer src="/book.js"></script><script defer src="/reactions.js"></script><link rel="stylesheet" href="/salon.css"><script defer src="/recall.js"></script><script defer src="/life.js"></script><script defer src="/salon.js"></script>
+<script defer src="/warmth.js"></script>
+<script defer src="/rhythm.js"></script><script defer src="/diary.js"></script>
+<link rel="stylesheet" href="/voice.css"><script defer src="/motion.js"></script><script defer src="/stream.js"></script><script defer src="/sound.js"></script><script defer src="/call.js"></script><script defer src="/voice.js"></script><script defer src="/models.js"></script><script defer src="/performance.js"></script><script defer src="/app.js"></script>
+<link rel="stylesheet" href="/stage.css"><link rel="stylesheet" href="/models.css">
+<link rel="stylesheet" href="/rhythm.css"><link rel="stylesheet" href="/diary.css">
+<script src="/floating.js"></script>
+</head><body data-mode="bar">
+%%FILTER%%
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<symbol id="i-feather" viewBox="0 0 24 24"><path d="M3 21L16 8M6 18V12L15 3Q22 0 21 7L17 12H13L15 14L11 18Z"/></symbol>
+<symbol id="i-pat" viewBox="0 0 24 24"><path d="M7 12V6a1.5 1.5 0 0 1 3 0v5V4a1.5 1.5 0 0 1 3 0v7V5a1.5 1.5 0 0 1 3 0v6V8a1.5 1.5 0 0 1 3 0v7c0 8-9 9-12 4l-4-6q-1-4 4-1l2 2"/></symbol>
+<symbol id="i-tea" viewBox="0 0 24 24"><path d="M3 10h14v4a7 6 0 0 1-14 0ZM17 10h2a3 3 0 0 1-2 6M2 21h18M7 7c-2-2 2-3 0-5M13 7c-2-2 2-3 0-5"/></symbol>
+<symbol id="i-sand" viewBox="0 0 24 24"><path d="M5 3h14M5 21h14M7 3v3c0 3 4 5 4 6s-4 3-4 6v3M17 3v3c0 3-4 5-4 6s4 3 4 6v3M8 7h8M8 18h8"/></symbol>
+<symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21 3 12C-3 4 8-1 12 7 16-1 27 4 21 12Z"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21M6 9L9 10M6 13L9 14M15 10L18 9M15 14L18 13"/></symbol>
+<symbol id="i-gear" viewBox="0 0 24 24"><path d="M10 2H14L15 5L17 6L20 5L22 9L20 11V16L22 15L20 19L17 18L15 19L14 22H10L9 19L7 18L4 19L2 15L4 13V12L2 9L4 5L7 6L9 5Z"/><circle cx="12" cy="12" r="3.7"/></symbol>
+<symbol id="i-max" viewBox="0 0 24 24"><path d="M4 9V4H9M15 4H20V9M20 15V20H15M9 20H4V16"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12Q12-4 22 12Q12 28 2 12ZM3 21L21 3"/><circle cx="12" cy="12" r="4"/></symbol>
+<symbol id="i-bar" viewBox="0 0 24 24"><path d="M6 3H18L17 10Q12 19 7 10ZM12 14V21M8 21H16M7 7H17"/></symbol>
+<symbol id="i-desk" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="M12 18V21M7 21H17"/></symbol>
+<symbol id="i-send" viewBox="0 0 24 24"><path d="M3 4L22 12L3 20L6 12ZM6 12H21"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M11 3Q11 11 2 12Q11 12 11 22Q12 12 21 12Q12 11 11 3ZM19 2V8M16 5H22"/></symbol>
+</defs></svg>
+<header class="top">
+ <div class="wordmark"><button id="storyBtn" data-panel="ourStory" aria-label="失乐园后 1.0，查看故事背景" title="查看我们的故事"><img src="/mark.svg" alt=""><b>失乐园后</b><small>1.0</small></button></div>
+ <nav><button data-mode="desk"><svg><use href="#i-desk"/></svg>虚拟桌面</button><button data-mode="bar"><svg><use href="#i-bar"/></svg>沉浸酒吧</button></nav>
+ <div class="tools"><button id="memory" data-panel="journal" aria-label="记忆簿" title="记忆簿"><svg viewBox="0 0 24 24"><path d="M5 3h14v18l-7-4-7 4z"/><path d="M12 6v7M8.5 9.5h7"/></svg><span id="bookCount">记忆簿</span></button>
+<button data-panel="pages" aria-label="小酒本" title="梵的私人日记" id="openPages"><svg><use href="#i-feather"/></svg><span>小酒本</span></button>
+  <button data-panel="history" aria-label="聊天记录" title="聊天记录"><svg><use href="#i-book"/></svg></button>
+  <button data-panel="gallery" aria-label="表情图鉴" title="表情图鉴"><svg><use href="#i-spark"/></svg></button>
+  <button data-panel="prefs" aria-label="设置" title="设置"><svg><use href="#i-gear"/></svg></button>
+  <button id="screen" aria-label="全屏" title="全屏"><svg><use href="#i-max"/></svg></button>
+ </div>
+</header>
+<main>
+<section id="bar">
+ <div id="room">
+  <div id="anchor"><img id="portrait" class="figure" src="/art/base.png" alt="梵·醺儿"><button id="touchPortrait" aria-label="轻碰梵的脸颊" title="轻碰脸颊"></button></div>
+  <div id="floatSpeech" hidden aria-hidden="true"></div>
+  <button type="button" id="dayBadge" data-panel="ritual" hidden></button>
+  <div class="glass"></div>
+  <button id="patSpot" data-act="pat" title="轻轻摸摸头" aria-label="轻轻摸摸梵的头"></button>
+  <div id="cafe">
+   <button id="feeling" data-panel="ritual" title="现在的心情与桌边时光"><svg><use href="#i-heart"/></svg><span id="feelingText">自在</span><b>›</b></button>
+   <div id="actions">
+    <button data-act="pat" title="摸摸头" aria-label="摸摸头"><svg><use href="#i-pat"/></svg><span>摸摸头</span></button>
+    <button data-act="tea" title="倒杯茶" aria-label="倒杯茶"><svg><use href="#i-tea"/></svg><span>倒杯茶</span></button>
+    <button data-panel="ritual" title="陪坐、盖章和打烊" aria-label="桌边时光"><svg><use href="#i-sand"/></svg><span id="sitLabel">陪坐</span></button>
+   </div>
+  </div>
+  <div id="aside" hidden><img alt=""><small></small></div>
+ </div>
+ <button class="corner" id="hide" aria-label="收起界面，保留浮字" title="收起界面，保留浮字。点击画面恢复"><svg><use href="#i-eye"/></svg></button>
+ <div id="caption">
+  <div class="name">梵·醺儿</div>
+  <div class="captionTools"><span id="emotion"></span><i>✦</i><button id="floatToggle" title="开关头边浮字" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="M5 6h14m-7 0v13m-3 0h6M5 9V6m14 3V6M2 14l2 2m16-1 2-2"/></svg>浮字</button><button data-panel="history"><svg><use href="#i-book"/></svg>记录</button></div>
+  <div id="line" tabindex="0" aria-live="polite"></div>
+  <div id="composer">
+    <div id="warning" hidden role="alert"><span></span><button id="retry">重试</button></div>
+    <div id="audioInfo" role="status" hidden><i></i><span></span><button type="button" id="quiet">取消</button></div>
+    <div id="callBar" role="status" hidden><i></i><strong>通话中</strong><span id="callLabel"></span><button id="hangup" type="button">挂断</button></div>
+    <form id="editor"  autocomplete="off">
+     <button type="button" id="call" aria-pressed="false" aria-label="连续通话，停顿后自动发送" title="连续通话 · 停顿后自动发送 F8"><svg viewBox="0 0 24 24"><path d="M6 3h3l1.6 5-2.4 2.1a15.5 15.5 0 0 0 5.7 5.7l2.1-2.4 5 1.6v3a3.2 3.2 0 0 1-3.6 3C10.2 20 4 13.8 3 6.6A3.2 3.2 0 0 1 6 3Z"/></svg></button>
+      <button type="button" id="mic" aria-label="语音输入" title="录音或结束 F7"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="13" rx="3"/><path d="M5 10v2a7 7 0 0 0 14 0v-2M12 19v3M9 22h6"/></svg></button>
+      <textarea id="draft"  maxlength="600" rows="1" placeholder="和梵·醺儿说点什么…" aria-label="输入消息"></textarea>
+      <small id="count" hidden></small>
+      <button type="button" id="replay" aria-label="重听上一句" title="重听上一句日语 F6"><svg viewBox="0 0 24 24"><path d="M3 9h4l5-5v16l-5-5H3zM16 8q4 4 0 8M19 5q7 7 0 14"/></svg></button>
+      <button id="send"  type="submit"><span>发送</span><svg><use href="#i-send"/></svg></button>
+    </form>
+  </div>
+ </div>
+</section>
+<section id="desk" hidden>
+ <div id="shortcuts">
+  <button data-mode="bar"><i style="--y:-102px"></i>酒吧镜头</button>
+  <button data-focus><i style="--y:-241px"></i>私人通讯</button>
+  <button data-panel="journal"><i style="--y:-380px"></i>记忆档案</button>
+  <button data-panel="gallery"><i style="--y:-519px"></i>表情图鉴</button>
+  <button data-panel="prefs"><i style="--y:-659px"></i>设置</button>
+ </div>
+ <div class="brand">✦　PANDEMONIUM OS</div>
+ <section class="window" id="lens">
+  <div class="title"><svg><use href="#i-bar"/></svg>酒吧镜头 <span id="lensTag"></span><button data-mode="bar" title="进入酒吧" aria-label="进入酒吧"><svg><use href="#i-max"/></svg></button></div>
+  <div id="frame"><div class="moulding"><i class="topline"></i><i class="btm"></i><i class="lt"></i><i class="rt"></i></div></div>
+ </section>
+ <section class="window" id="messages">
+  <div class="title"><svg><use href="#i-book"/></svg>私人通讯 <span>梵·醺儿</span><button data-panel="history" title="聊天记录" aria-label="查看聊天记录"><svg><use href="#i-book"/></svg></button></div>
+  <div id="chat" role="log"></div>
+  <div id="dock"></div>
+ </section>
+ <div class="task"><button data-panel="prefs"><b>♥</b> 开始</button><button data-mode="bar">酒吧镜头</button><button data-focus>私人通讯</button><time></time></div>
+</section>
+<div id="toast" hidden role="status"></div>
+</main>
+<footer><button id="connection" data-panel="prefs"><i></i><span>本地模型准备中</span></button><span id="feedback"></span><button id="new">＋ 新对话</button></footer>
+<button id="restore" hidden aria-label="恢复界面"></button>
+<dialog id="drawer">
+ <div class="drawerTop"><h2></h2><button data-close aria-label="关闭">×</button></div>
+<section id="pages" hidden>
+  <div id="diaryIndex" hidden></div>
+  <div class="folio">
+   <header><span>失乐园后　/　1.0</span><span id="leafNumber"></span></header>
+   <div class="paper">
+    <div class="fold"></div><div class="inkDate" id="leafDate"></div>
+    <h3 id="leafTitle"></h3>
+    <p id="leafQuote"></p><p id="leafThought"></p>
+    <div id="sigil"><svg><use href="#i-bar"/></svg></div>
+    <div id="signed">梵 · 醺儿</div>
+   </div>
+   <div class="turnPage"><button id="older">‹　往前翻</button><span id="leafMood"></span><button id="newer">往后翻　›</button></div>
+  </div>
+  <div id="pageActions"><button id="rewrite">请她再写一遍</button><button id="tear">撕下这页</button></div>
+  <small id="leafHelp"></small>
+  <div class="journalHead"><h3>还惦记着</h3><button data-panel="journal">记忆簿　›</button></div>
+  <div id="promises"></div>
+  <label class="row tune">允许梵写私人日记 <input type="checkbox" id="keepDiary"></label>
+ </section>
+ <section id="ritual" hidden>
+  <div class="ritHead"><div class="ritKicker"><small>万魔殿　✦　<span id="phase"></span></small><time id="ritClock"></time></div>
+   <h3 id="affect"></h3><p id="affectLine"></p>
+   <button id="jumpLeaf" type="button" data-panel="pages" hidden></button>
+  </div>
+  <div class="habit eveningActions"><div><button data-act="talk">听她开口</button><button data-act="toast">以茶碰杯</button><button id="nightAction" data-act="night">晚安打烊</button></div>
+   <small id="tableHint"></small>
+  </div>
+  <div class="habit"><h3>陪我坐会儿 <span id="clockLeft"></span></h3>
+   <p>翻转沙漏，安静坐一会儿。打烊会收起沙漏。</p>
+   <div id="spans"><button data-min="5">5 分钟</button><button data-min="15">15 分钟</button><button data-min="25">25 分钟</button></div>
+   <div id="timing"><button id="pauseSit">暂停</button><button id="endSit">结束陪坐</button></div>
+  </div>
+  <div class="habit"><h3>把今天盖在杯垫上</h3><p id="lastStamp">选一枚印章，下次见面再还给你。</p>
+   <div class="seals"><button data-seal="小小胜利">小小<br>胜利</button><button data-seal="辛苦了">辛苦<br>了</button><button data-seal="寻常好日">寻常<br>好日</button></div>
+  </div>
+  <div class="habit routineTimes"><label class="row">让她主动搭话 <input type="checkbox" id="chime"></label>
+   <p>只在页面处于前台、你没打字时问候一次。说「别打扰我」可暂停，点「恢复搭话」后继续。</p>
+   <label class="row">空闲多久后开口<select id="chimeWait"><option value="1">1 分钟</option><option value="3">3 分钟</option><option value="10">10 分钟</option><option value="20">20 分钟</option></select></label>
+   <label class="row">每天的安静时段<input type="checkbox" id="quietHours"></label>
+   <div id="quietWindow" hidden>
+    <input type="time" id="quietFrom" aria-label="安静开始时间" required><span>至</span>
+    <input type="time" id="quietTo" aria-label="安静结束时间" required><small id="quietDays"></small>
+   </div>
+   <small id="quietHint"></small><button id="resumeChat">恢复搭话</button>
+   <small>使用本机时间。安静时段内仍可以主动找她说话。</small>
+  </div>
+ </section>
+
+ <section id="journal" hidden>
+  <div id="bookIntro"><div class="opener"><small>AFTER PARADISE　 /　 1.0</small><b id="bookNumber"></b></div>
+   <h3>失乐园后</h3>
+   <p id="bookDays"></p></div>
+  <div class="bookLine"><label>长期记忆 <input type="checkbox" id="longTerm"></label><button id="addNote">＋ 记一笔</button></div>
+  <small id="bookSummary"></small><small id="bookInfo" aria-live="polite"></small>
+  <div id="bookTrace" hidden><button id="traceOpen" type="button" aria-expanded="false">上轮回忆</button><div id="traceRows" hidden></div></div>
+  <input type="search" id="searchNote" placeholder="查找称呼、喜好或聊过的事" aria-label="查找记忆">
+  <div id="categories"><button data-filter="all">全部</button><button data-filter="profile">偏好</button><button data-filter="pin">叮嘱</button><button data-filter="episode">往事</button><button data-filter="feeling">心情</button><button data-filter="plan">约定</button></div>
+  <div id="notes"></div>
+  <div class="bookLine bookBottom"><button id="fromFile">导入旧记录</button><input hidden type="file" accept=".txt,text/plain" id="legacyFile"><button id="clearBook">清空记忆簿</button></div>
+ </section>
+ <section id="ourStory" hidden>
+  <div class="chapter">AFTER PARADISE　/　AFTER</div>
+  <h3>那晚之后</h3>
+  <p>两只杯子摆在面前。你没有封闭地狱。你选了继续干杯，选了和她一起留在万魔殿。</p>
+  <p>她还是那个喝到第三杯就爱改规则的酒魔。如今她偶尔还会问你，那一刻是不是故意让她等了那么久。</p>
+  <h3>梵·醺儿 <small>Femme Soule</small></h3>
+  <p>她曾把夺走灵魂当作救赎。如今，你自愿留在了这里。她依然擅长先把你逗得接不上话，轮到你认真回应时，倒是她先慌了。</p>
+  <p>如果想听她自己讲，试试问起银钥匙、那三幅画，或者当年的最后两杯。</p>
+  <small>本页含结局剧透。结局后的日常为同人续写。聊天由 AI 扮演，角色设定与个人记忆分开保存。</small>
+  <button class="sub" data-panel="journal">打开记忆簿　›</button>
+ </section>
+ <section id="history" hidden>
+  <div class="row"><span id="historyCount"></span><button id="download">导出文本</button></div>
+  <div id="transcript"></div>
+ </section>
+ <section id="prefs" hidden>
+  <div id="models" class="group">
+   <div class="row modelTop"><h3>对话模型</h3><button id="jumpVoice">语音与浮字　↓</button></div>
+   <div id="currentModel"><i></i><strong id="modelState"></strong><button id="reconnect">重新连接</button></div>
+   <div class="machine">
+    <label><input type="radio" name="model" value="4b">Qwen3 · 4B</label>
+    <label><input type="radio" name="model" value="1.7b">1.7B 轻量</label>
+    <button id="localApply">使用本机</button>
+   </div>
+   <div id="apiPanel">
+    <div class="row modelTop"><h3>接入 API</h3>
+     <select id="apiPreset" aria-label="快速填入本机服务地址">
+      <option value="">快速填入地址</option>
+      <option value="http://127.0.0.1:11434/v1">Ollama</option>
+      <option value="http://127.0.0.1:1234/v1">LM Studio</option>
+     </select>
+    </div>
+    <small>兼容 OpenAI Chat Completions。远程服务请使用 HTTPS。</small>
+    <label for="apiUrl">服务地址 <em>Base URL</em></label>
+    <input id="apiUrl" type="url" spellcheck="false" autocomplete="off" maxlength="2048" placeholder="https://example.com/v1">
+    <div class="row">
+     <label for="apiKey">密钥 <em>API Key</em></label><button id="apiRelease" hidden>不使用已存密钥</button>
+    </div>
+    <input id="apiKey" type="password" autocomplete="new-password" spellcheck="false" maxlength="4096" placeholder="无需密钥时留空">
+    <label for="apiModel">模型名称 <em>Model ID</em></label>
+    <div class="apiEntry"><input id="apiModel" autocomplete="off" spellcheck="false" maxlength="256" placeholder="输入模型 ID 或从列表选择"><button id="apiList">获取列表</button></div>
+    <select id="apiChoices" hidden aria-label="接口返回的可用模型"></select>
+    <label class="row" for="apiHistory">对话上下文
+     <select id="apiHistory">
+      <option value="session">仅启用后 · 最多 8 轮</option>
+      <option value="single">只发送当前一句</option>
+      <option value="recent">包含旧对话 · 最多 8 轮</option>
+     </select>
+    </label>
+    <label class="row">流式接收回复<input type="checkbox" id="apiStream" checked></label>
+    <label class="row">附带相关长期记忆和约定<input type="checkbox" id="apiMemory"></label>
+    <label class="row" id="apiBackgroundRow" hidden>允许日记和主动聊天调用接口<input type="checkbox" id="apiBackground"></label>
+    <label class="row">记住配置和密钥 <em>Windows 加密</em><input type="checkbox" id="apiRemember"></label>
+    <div class="apiNote">启用后会将角色设定、所选对话及语音转写文字发送至该服务。录音与语音合成留在本机。测试只发固定短句，服务商可能计费。</div>
+    <div id="apiButtons"><button id="apiTest">测试连接</button><button id="apiApply">启用 API</button><button id="apiForget">清除配置</button></div>
+    <div id="apiStatus" role="status" aria-live="polite">当前使用本机模型。</div>
+   </div>
+  </div>
+  <div class="group voicePrefs"><h3>日语语音与浮字</h3>
+   <label class="row">对话语言<select id="language"><option value="ja">日本語</option><option value="zh">中文文字</option></select></label>
+   <label class="row">显示中文字幕<input id="subtitles" type="checkbox"></label>
+   <label class="row">说话时显示头边浮字<input id="floating" type="checkbox" checked></label>
+   <label class="row">浮字内容<select id="floatLanguage"><option value="ja">日语原文</option><option value="zh">优先中文译文</option></select></label>
+   <small>浮字随声音逐字出现，长句自动分段。没有译文时显示日语原文。</small>
+   <label class="row">自动朗读日语回复<input id="speak" type="checkbox"></label>
+   <label class="row">音量<input id="volume" type="range" min="0" max="100" step="1"><output id="volumeNum"></output></label>
+   <label class="row">播放方式<select id="flow" aria-describedby="flowInfo"><option value="whole">整句 · 音质优先</option><option value="auto">流式 · 稳定缓冲</option><option value="fast">流式 · 首段优先</option></select></label>
+   <small id="flowInfo">整句合成完成后播放，保留换气与停顿。等待略长，通话中仍可随时打断。</small>
+   <small id="voiceTiming" hidden></small>
+   <div class="row"><strong>免按键通话</strong><button type="button" id="callToggle">开始连续通话</button></div>
+   <small>点击电话或按 F8 开始。停顿后自动发送，开口可打断。通话时背景音乐静音。按 Esc 或切到后台会挂断并释放麦克风。</small>
+   <label class="row">单次录音停顿后自动结束<input type="checkbox" id="autoEnd"></label>
+   <label class="row">单次录音转写后直接发送<input type="checkbox" id="autosend"></label>
+   <small>F7 开始说话，再按结束。流式模式停顿约 0.7 秒后自动停录，整句模式约 1 秒。最长 25 秒，仅本机识别。F6 重听或停止，Esc 取消。</small>
+   <div class="row"><small id="voiceState">本机 AI 合成语音</small><button id="testVoice">试听</button></div>
+   <div class="voiceExamples"><button data-sample="0">日常</button><button data-sample="1">安慰</button><button data-sample="2">开心</button></div>
+   <div class="voiceExamples"><button data-sample="3">轻笑</button><button data-sample="4">气声</button><button data-sample="5">撒娇</button><button data-sample="6">坏笑</button></div>
+   <small>Star_AIVoice / FEMME model · 非商业研究用</small>
+  </div>
+  <div class="group"><h3>相处方式</h3><button data-panel="pages">梵的小酒本</button> <button data-panel="ritual">桌边时光</button>
+  <label class="row">本地语义检索 <input id="semantic" type="checkbox"></label><small id="recallStatus"></small></div>
+  <div id="disc" class="group voicePrefs"><h3>原声唱片　/　Soundtrack</h3>
+    <div class="row"><select id="track" aria-label="原声曲目"></select><button type="button" id="musicToggle">播放</button></div>
+    <label class="row">音乐音量<input type="range" id="musicLevel" min="0" max="60"><output id="musicNumber"></output></label>
+    <small id="musicInfo">22 首本机 DLC 曲目 · 说话时降低音量，录音时静音</small>
+   </div>
+  <div class="group"><h3>画面与表情</h3>
+   <label class="row">酒吧灯光 <input type="range" id="light" min="65" max="120" step="1"><output></output></label>
+   <label class="row">根据对话切换动作 <input type="checkbox" id="motion"></label>
+   <label class="row">空闲时的小表情 <input type="checkbox" id="ambient"></label>
+   <small>空闲时轻碰她的脸颊，看看她今天的心情。试演和轻碰都不会写入记忆。</small>
+   <label class="row">只显示静态立绘 <input type="checkbox" id="still"></label>
+   <button class="sub" data-panel="gallery">查看表情与动作　›</button>
+  </div>
+  <div class="group"><h3>故事与记忆</h3><button data-panel="ourStory">失乐园后</button> <button data-panel="journal">记忆簿</button></div><div class="group"><h3>聊天记录</h3>
+   <label class="row">在此浏览器保留当前对话 <input type="checkbox" id="remember"></label>
+   <p>关闭保留会移除此浏览器中已保存的本版记录。长期记忆由记忆簿单独管理。已发送给接口服务商的内容不受此开关影响。</p>
+   <button id="reset">新对话，保留长期记忆</button>
+  </div>
+  <div class="group"><h3>失乐园后　1.0</h3>
+  <p>本地同人聊天体验，回答由 AI 生成。人物 GIF 来自 <a target="_blank" rel="noopener noreferrer" href="https://www.bilibili.com/opus/1279796711138525203">Katyushark 的原帖 ↗</a>。</p>
+  <button id="exit">关闭本地服务</button></div>
+ </section>
+ <section id="gallery" hidden>
+  <div class="sample"><img alt="原帖动图预览" id="sample"></div>
+  <div class="auditionRow"><div id="detail"></div><button id="audition">在场景试演</button></div>
+  <div id="filters"><button data-kind="face">表情</button><button data-kind="pose">动作</button><button data-kind="sticker">小剧场</button></div>
+  <div id="grid"></div>
+ </section>
+</dialog>
+<dialog id="noteEditor">
+<h2 id="noteTitle"></h2><textarea id="noteText" maxlength="165" rows="4" aria-label="记忆内容" placeholder="比如：以后叫我小满"></textarea>
+<small id="noteError"></small><div><button id="discardNote">取消</button><button id="saveNote">保存</button></div>
+</dialog>
+<dialog id="confirm"><h2></h2><p></p><div><button id="no">取消</button><button id="yes">确认</button></div></dialog>
+</body></html>
+

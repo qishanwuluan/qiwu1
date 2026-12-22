@@ -1,0 +1,73 @@
+/* Small brass fittings, an oxblood cover and a folded sheet of writing paper */
+#openPages{width:auto;gap:5px;color:#ebc291;font:15px var(--serif);padding:0 6px;position:relative}
+#openPages.newLeaf:after{content:"";position:absolute;right:0;top:4px;width:5px;height:5px;background:#ffc29e;border-radius:50%;box-shadow:0 0 6px #ef925e}
+#cafe{position:absolute;left:clamp(16px,2.4vw,52px);top:8%;z-index:1;display:grid;gap:10px;color:#ecd9d9}
+#feeling,#actions{background:linear-gradient(110deg,#271823ee,#170f19e8);border:1px solid #795064;border-radius:6px;box-shadow:0 6px 18px #08020d5e;backdrop-filter:blur(7px)}
+#feeling{color:#f2b2c2;padding:10px 13px;font:15px var(--serif);letter-spacing:1px}
+#feeling b{font:18px Georgia;margin-left:auto}
+#feeling svg{width:17px;height:17px;fill:#ad4c6a}
+#actions{display:grid;justify-self:start;padding:4px 10px}
+#actions button{font-size:13px;letter-spacing:1px;gap:10px;padding:11px 6px;justify-content:flex-start}
+#actions button+button{border-top:1px solid #74526480}
+#actions svg{width:18px;height:18px;stroke:#ecb788}
+#patSpot{position:absolute;top:9%;left:41%;width:18%;height:17%;border-radius:50%;cursor:grab}
+#patSpot:active{cursor:grabbing}
+body.clean #cafe,body.clean #patSpot{display:none}
+#frame #cafe{top:auto;bottom:8%;left:8%;right:8%;display:flex;justify-content:space-between;gap:4px}
+#frame #actions{display:flex;padding:0 5px}
+#frame #actions button{padding:7px 10px}
+#frame #actions button+button{border-top:0}
+#frame #actions span{display:none}
+#frame #feeling{padding:5px 10px;font-size:13px}
+#pages,#ritual{padding:18px 21px 25px;gap:13px}
+#pages>*,#ritual>*{flex-shrink:0}
+.folio{padding:15px 15px 10px 20px;border-radius:4px 10px 10px 4px;background:linear-gradient(90deg,#3a1521 2px,#663040 9px,#351421 12px,#592335 17px,#48212e 84%,#3d1a27);border:1px solid #91586a;box-shadow:inset 0 0 0 4px #361522,inset 0 0 0 5px #b7846659,0 8px 16px #0903095c}
+.folio header,.turnPage,.journalHead,.pendingPlan{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.folio header,.turnPage{font:13px var(--serif);letter-spacing:1px;color:#f1cca1;padding:1px 4px 10px}
+.turnPage{padding:11px 4px 2px;font-size:14px}
+.turnPage button{min-height:28px}
+#leafMood{color:#f8c6ca;font-size:13px}
+.paper{isolation:isolate;position:relative;padding:24px 25px 20px 29px;overflow:hidden;color:#4c3032;min-height:326px;background:linear-gradient(90deg,#b2947b77 0,transparent 5%,transparent 7%,#c48b872e 7.3%,transparent 7.6%),radial-gradient(ellipse at 45% 30%,#fff2d9,#ecd4b7);border-radius:2px 0 0 2px;box-shadow:0 2px #a37a5e,0 3px #d7b292,0 6px 9px #180a0dd1}
+.fold{position:absolute;top:0;right:21px;width:18px;height:41px;background:#883042;clip-path:polygon(0 0,100% 0,100% 100%,50% 80%,0 100%)}
+.inkDate{font:13px var(--serif);color:#81534b;letter-spacing:1px;min-height:18px}
+.paper h3{font:600 23px var(--serif);letter-spacing:2px;margin:13px 0 16px;color:#6a2832}
+.paper p{overflow-wrap:anywhere;white-space:pre-line}
+#leafQuote{padding:6px 8px 6px 10px;border-left:2px solid #ac6a5e;background:#9c694910;font:14px/1.75 var(--serif);color:#80554a;margin-bottom:13px}
+#leafThought{font:19px/33px KaiTi,STKaiti,var(--serif);background:repeating-linear-gradient(transparent 0 32px,#88563026 32px 33px)}
+#signed{text-align:right;font:20px KaiTi,var(--serif);margin:17px 4px 0;color:#702c37;transform:rotate(-3deg)}
+#sigil{position:absolute;left:27px;bottom:14px;width:37px;height:37px;border:2px double #982e3c9c;border-radius:50%;box-shadow:inset 0 0 0 2px #e4c9a6,inset 0 0 0 3px #982e3c9c;display:grid;place-items:center;transform:rotate(-15deg);color:#983340bf}
+#sigil svg{width:18px}
+#pageActions,.habit>div{display:flex;gap:10px}
+#pageActions button,.habit button,.habit select,#resumeChat{background:#31232e;border:1px solid #755064;padding:7px 13px;border-radius:4px;font-size:13px;color:#ebc9d0}
+#pageActions button:first-child,.habit button:hover,#pageActions button:hover{background:#512a3d;color:#ffd5e5}
+#pageActions button:last-child{margin-left:auto}
+#leafHelp,.habit p,#promises,.habit small,.ritHead p{color:#cfb6c0;line-height:1.85;font-size:13px}
+.journalHead{padding-top:15px;border-top:1px solid #573e50}
+.journalHead h3,.habit h3{font:18px var(--serif);color:#ffcad6;letter-spacing:2px}
+.journalHead button,.pendingPlan button{font-size:13px;color:#e2a8bb}
+.pendingPlan{padding:7px 0;font-size:14px;color:#eddcd9}
+.tune{border-top:1px solid #4b3545;padding-top:15px}
+.ritHead{padding:22px;margin:-18px -21px 0;background:linear-gradient(90deg,#210f19eb,#341a2899),url(/art/room.png) 50% 35%/cover;border-bottom:1px solid #5d3d51}
+.ritHead h3{margin:8px 0;font:25px var(--serif);color:#efbdca;letter-spacing:3px}
+.ritHead small{font:13px var(--serif);letter-spacing:2px;color:#edc99c}
+.ritHead p{color:#f9e2e0}
+.habit{border-bottom:1px solid #533945;padding:6px 0 18px}
+.habit p{margin:8px 0 12px}
+#clockLeft{color:#f0be87;font:15px Georgia}
+.habit .seals{gap:20px}
+.seals button{background:#4b222d;border:3px double #bb707e;border-radius:5px;color:#f1a6b1;font:16px/1.05 var(--serif);width:56px;height:56px;padding:4px;letter-spacing:2px;transform:rotate(-5deg)}
+.seals button:nth-child(2){transform:rotate(3deg)}
+.habit h3+div{margin-top:13px}
+.habit small{display:block;margin-top:12px}
+#resumeChat{margin-top:8px}
+@media(max-width:1270px){#openPages span{display:none}.tools{gap:6px}}
+@media(max-width:930px){#actions span{display:none}#actions button{padding:10px 4px}#feeling{padding:7px 9px;font-size:12px}}
+@media(max-width:760px){
+ #cafe{top:10px;left:10px;gap:5px}#actions{padding:2px 6px}#actions button{padding:9px 4px}
+ #openPages{width:29px;padding:0}#feeling{gap:5px}#feeling svg{height:15px;width:15px}
+ #frame #cafe{bottom:8%;left:8%;right:8%}#frame #feeling{padding:5px 8px;font-size:12px}#frame #actions button{padding:6px 7px}
+ #pages,#ritual{padding:15px 13px}.ritHead{margin:-15px -13px 0}.paper{padding:20px 19px 19px 24px}#leafThought{font-size:17px}
+ .habit>div{gap:6px}.habit button{padding:7px 10px}.habit .seals button{padding:4px}.tools{gap:0}
+}
+@media(max-width:375px){.tools button[data-panel=history]{display:none}.habit button{padding:6px 8px}.tools #memory{width:25px}}
+@media(max-height:540px){#cafe{top:4%}#actions span{display:none}#actions button{padding:5px 3px}#feeling{padding:4px 9px;font-size:12px}}

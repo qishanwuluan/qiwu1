@@ -1,0 +1,45 @@
+/* The room darkens only after the user says goodnight. Text keeps its contrast. */
+#dayBadge{position:absolute;z-index:5;top:15%;left:clamp(22px,3.3vw,72px);gap:8px;padding:7px 14px;
+ background:#21111dd9;color:#efc291;border:1px solid #b58362a3;box-shadow:inset 0 0 0 2px #251820,inset 0 0 0 3px #73534588,0 4px 14px #10091166;
+ font:600 14px var(--serif);letter-spacing:2px;transform:rotate(-1deg)}
+#dayBadge:before{content:"☾";color:#ffc585;font:18px Georgia}
+#dayBadge:hover{color:#fff0d6;background:#4f2431}
+#dayBadge[hidden],body.clean #dayBadge{display:none}
+#frame #dayBadge{left:7%;top:8%;font-size:12px;padding:4px 8px}
+body[data-closed="true"] #bar #room:before{filter:brightness(calc(.93 * var(--dim))) saturate(.79)}
+body[data-closed="true"] #frame #room:before{filter:brightness(.7)}
+body[data-closed="true"] #bar #feeling:before{background:#512437dc}
+.ritKicker{display:flex;align-items:baseline;justify-content:space-between}
+#ritClock{color:#ebc9ad;font:italic 21px Georgia,serif;letter-spacing:1px}
+#ritual .ritHead{background:linear-gradient(94deg,#1e101af0 14%,#311622ca 55%,#260e1873),url(/art/room.png) center 36%/cover;padding:17px 21px 14px}
+#ritual .ritHead h3{font:24px var(--heavy);letter-spacing:2px;margin:6px 0 4px}
+#ritual .ritHead #jumpLeaf{font:13px var(--serif);color:#efc492;letter-spacing:1px;text-align:left;margin-top:10px;line-height:1.5;border-bottom:1px solid #ac795c7a}
+#ritual .habit{padding:3px 0 14px}
+#ritual .habit h3{font:17px var(--heavy);letter-spacing:1px}
+#ritual .habit p,#ritual .habit small{margin:6px 0 9px;line-height:1.65}
+#ritual .habit small:last-child{margin-bottom:0}
+#ritual #tableHint{margin-bottom:0}
+#ritual .habit button,#ritual .habit select,#quietWindow input{border:1px solid #79485d;border-radius:3px;background:#2d1b28;padding:7px 12px;min-height:33px;font-size:13px;white-space:nowrap}
+#ritual .habit button:hover{background:#522638}
+#ritual .eveningActions button,#spans button,#timing button{flex:1}
+#ritual #nightAction{background:#6e2b43;color:#ffe2dc;border-color:#ae5b74}
+#ritual #nightAction:hover{background:#8b3957}
+#ritual .seals{gap:18px;margin:14px 0 5px}
+#ritual .seals button{border:3px double #b96b7c;color:#efafbe;background:#441a2a;font:600 15px/1.12 var(--serif);padding:3px}
+#ritual .seals button:hover,#ritual .seals button[aria-pressed=true]{color:#ffe1b2;background:#792c42;border-color:#e6b68b}
+#ritual .routineTimes{border:0;padding-bottom:4px}
+#ritual .routineTimes label{margin:0;min-height:36px}
+#chimeWait{color:#edbec8}
+#quietWindow:not([hidden]){display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-bottom:10px;color:#c7a5a9}
+#quietWindow input{color:#ffe9d4;font:15px Georgia;min-width:0;max-width:40%;padding:5px 7px;color-scheme:dark}
+#quietWindow input:focus-visible{outline:1px solid #ecb37d}
+#ritual #quietDays{margin:0;color:#d1a38b;font-size:12px}
+#ritual #quietHint{color:#efb58e;margin-bottom:0}
+@media(max-width:760px){
+ #ritual .ritHead{padding:13px 16px}
+ #dayBadge{font-size:12px;top:calc(10px + 30%);left:10px;padding:5px 9px}
+ #bar #dayBadge{top:auto;bottom:33%;font-size:12px;left:12px}
+ #ritual .habit button,#ritual .habit select{padding:6px 8px}
+}
+@media(max-width:360px){#ritual .habit button{font-size:12px;padding:6px 4px}#ritual #quietDays{width:100%}}
+@media(max-height:590px){#bar #dayBadge{display:none}}

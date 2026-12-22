@@ -1,0 +1,67 @@
+#storyBtn{border-left:1px solid #624550;padding:2px 0 2px 15px;color:#ddb6c2;letter-spacing:2px;font:16px var(--serif)}
+#storyBtn:hover{color:#ffdaea}
+#memory{width:auto;border:1px solid #694052;background:#32212c;border-radius:5px;padding:0 12px;color:#f6bccb;font-size:13px;gap:7px}
+#memory:hover{background:#4b2e3c}#memory svg{width:17px;height:17px}
+#journal,#ourStory{padding:0 21px 13px}
+#bookIntro{position:relative;isolation:isolate;margin:0 -21px 12px;padding:18px 22px 16px;background:#30222a;border-bottom:1px solid #60394a}
+#bookIntro:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#21141e 2%,#23141abe 50%,#1d12177a),url(/art/room.png) 50% 36%/cover;z-index:-1}
+.opener{display:flex;align-items:center;justify-content:space-between;height:20px}
+.opener small,.chapter{font:12px Georgia;letter-spacing:3px;color:#e9abbd}
+#bookNumber{font:italic 43px Georgia;color:#efc6d1;position:absolute;right:22px;top:26px}
+#bookIntro h3,#ourStory h3{font:25px var(--serif);letter-spacing:3px;margin:8px 0 10px}
+#bookIntro p{color:#eed2db;font:14px/1.7 var(--serif)}
+.bookLine,#categories,#noteEditor div{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.bookLine label{display:flex;align-items:center;gap:10px}
+.bookLine button,#noteEditor button,#ourStory button{padding:6px 13px;border:1px solid #774b61;border-radius:4px;color:#f5cad9}
+#addNote,#saveNote{color:#23151c;background:#e5a3b6}
+#bookSummary,#bookInfo{display:block;line-height:1.65;margin:4px 0 0;overflow-wrap:anywhere}
+#bookInfo{color:#eaacbd}
+#bookInfo:empty{display:none}
+#searchNote,#noteText{margin:12px 0 7px;padding:10px 13px;background:#161118;color:#f1dfe5;border:1px solid #604052;border-radius:4px;font-size:14px;outline-color:#db94aa}
+#categories{padding:0 0 5px;gap:0}
+#categories button{flex:1;padding:8px 0;border-bottom:2px solid #44303c;color:var(--faint);font-size:13px}
+#categories button[aria-pressed=true]{color:#f5b5c5;border-color:#da87a3}
+#notes{overflow:auto;scrollbar-width:thin;min-height:117px;flex:1}
+.memCard{margin:10px 1px;padding:12px 14px;border:1px solid #533745;border-radius:6px;background:linear-gradient(130deg,#30202a,#261c24);overflow-wrap:anywhere}
+.memCard header,.memCard div{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.memCard div{justify-content:end;gap:16px;margin-top:7px}
+.memCard div button{font-size:12px;color:#e7a8bc}
+.memCard b{font-size:13px;color:#dcacbd;font-weight:500}
+.memCard p{margin:8px 0 0;line-height:1.55;white-space:pre-wrap}
+.memCard summary{cursor:pointer}
+.memCard details{color:#d2b1be;font-size:12px;margin:8px 0}
+.memEmpty{color:#b59aa6;padding:23px 14px;line-height:1.85;background:#33232f52}
+.bookBottom{padding:13px 0 0;border-top:1px solid #513746}
+.bookBottom button{font-size:13px}
+#ourStory{line-height:1.8}
+#ourStory p{font:17px/1.9 var(--serif);margin:0 0 16px;color:#e6cfd7}
+#ourStory .chapter{margin:25px 0 6px}
+#ourStory h3{font-size:23px;color:#f7b2c5}
+#ourStory button{min-height:36px;margin:18px 0}
+#noteEditor{max-width:min(410px,94vw);width:90%;padding:22px}
+#noteText{width:100%;resize:vertical;margin-top:20px}
+#noteEditor div{justify-content:flex-end;margin-top:16px}
+#noteError{color:#efafba}
+#journal>*:not(#notes){flex-shrink:0}
+@media(max-width:1110px){#storyBtn{display:none}#memory span{display:none}#memory{padding:0 6px;border:none;background:none}#memory svg{width:20px;height:20px}}
+@media(max-width:760px){#storyBtn{display:none}.top{gap:0}.tools{gap:1px}nav button{padding:0 6px}.tools #memory{width:29px}#bookIntro{padding-top:12px;padding-bottom:12px}#bookIntro p{display:none}#bookNumber{top:11px;font-size:37px}}
+@media(max-width:355px){nav svg:not(.defs){display:none}}
+@media(max-height:650px){#bookIntro{display:none}#journal{padding-top:12px}}
+#bookDays{font-size:13px;letter-spacing:.5px;color:#e0bbc7}
+#bookTrace{margin:6px 0 0;padding:6px 10px;background:#321f29;border-left:2px solid #a25a75;font-size:12px}
+#traceOpen{color:#efbece;width:100%;display:flex;align-items:center;justify-content:space-between;min-height:22px}
+#traceOpen:after{content:'＋';font-size:14px}
+#traceOpen[aria-expanded=true]:after{content:'−'}
+#traceRows{max-height:108px;overflow-y:auto;scrollbar-width:thin}
+#traceRows button{display:block;width:100%;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#dfcbd2;padding:6px 0;border-top:1px solid #563245}
+#traceRows button:hover{color:#fff}
+.memCard[data-kind=plan]{background:linear-gradient(110deg,#32242a,#271c22);border-color:#644451}
+.memCard[data-kind=plan] b,.memCard[data-kind=plan] .noteState{color:#e1b68d}
+.memCard[data-kind=feeling] b{color:#d2aedb}
+.noteState{display:block;font-size:12px;margin-top:7px;line-height:1.5;color:#be9eae}
+.memCard header small{font-size:12px;color:#bd9cab}
+.memCard div button{min-height:24px}
+.memCard div button:hover{color:#fff}
+#confirm p{white-space:pre-line;overflow-wrap:anywhere;max-height:50dvh;overflow:auto}
+#categories button{min-height:35px}
+@media(max-height:730px){#bookIntro{display:none}#journal{padding-top:12px}}

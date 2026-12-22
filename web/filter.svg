@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" style="position:absolute;width:0;height:0" aria-hidden="true"><defs>
+<filter id="inkDisplay" color-interpolation-filters="sRGB" x="0" y="0" width="100%" height="100%">
+<feMorphology in="SourceAlpha" operator="dilate" radius="1.3" result="outside"/>
+<feMorphology in="outside" operator="erode" radius="1.3" result="closed"/>
+<feGaussianBlur in="SourceGraphic" stdDeviation="1.1" result="soft"/>
+<feComponentTransfer in="soft" result="cover"><feFuncA type="linear" slope="2"/></feComponentTransfer>
+<feComposite in="SourceGraphic" in2="cover" operator="over" result="base"/>
+<feMorphology in="closed" operator="erode" radius="1.3" result="inside"/>
+<feComposite in="base" in2="inside" operator="in" result="ink"/>
+<feFlood flood-color="#180f16" result="contour"/>
+<feComposite in="contour" in2="closed" operator="in" result="edge"/>
+<feComposite in="ink" in2="edge" operator="atop"/>
+</filter></defs></svg>

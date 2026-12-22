@@ -1,0 +1,90 @@
+[
+  {
+    "name": "01_轻笑_整句.wav",
+    "line": "ふふっ、やっぱり気づいてた？",
+    "device": "GPU FP32",
+    "first": 3.58,
+    "total": 3.58,
+    "duration": 2.99,
+    "peak": 27652,
+    "rms": 4064,
+    "blocks": 1
+  },
+  {
+    "name": "01_轻笑_流式.wav",
+    "line": "ふふっ、やっぱり気づいてた？",
+    "device": "GPU FP32",
+    "first": 2.33,
+    "total": 4.52,
+    "duration": 3.23,
+    "peak": 32541,
+    "rms": 4554,
+    "blocks": 4
+  },
+  {
+    "name": "02_气声_整句.wav",
+    "line": "しっ……今のは二人だけの秘密だよ。",
+    "device": "GPU FP32",
+    "first": 3.47,
+    "total": 3.47,
+    "duration": 3.92,
+    "peak": 29162,
+    "rms": 3366,
+    "blocks": 1
+  },
+  {
+    "name": "02_气声_流式.wav",
+    "line": "しっ……今のは二人だけの秘密だよ。",
+    "device": "GPU FP32",
+    "first": 1.63,
+    "total": 3.32,
+    "duration": 3.72,
+    "peak": 32601,
+    "rms": 5356,
+    "blocks": 4
+  },
+  {
+    "name": "03_撒娇_整句.wav",
+    "line": "あと少しだけ、隣に座っててもいい？",
+    "device": "GPU FP32",
+    "first": 4.39,
+    "total": 4.39,
+    "duration": 4.27,
+    "peak": 29162,
+    "rms": 3219,
+    "blocks": 1
+  },
+  {
+    "name": "03_撒娇_流式.wav",
+    "line": "あと少しだけ、隣に座っててもいい？",
+    "device": "GPU FP32",
+    "first": 1.65,
+    "total": 4.75,
+    "duration": 4.51,
+    "peak": 29161,
+    "rms": 4067,
+    "blocks": 5
+  },
+  {
+    "name": "04_心疼_整句.wav",
+    "line": "そっか。今日はここで、ひと息つこう。",
+    "device": "GPU FP32",
+    "first": 5.24,
+    "total": 5.24,
+    "duration": 5.7,
+    "peak": 29162,
+    "rms": 4651,
+    "blocks": 1
+  },
+  {
+    "name": "04_心疼_流式.wav",
+    "line": "そっか。今日はここで、ひと息つこう。",
+    "device": "GPU FP32",
+    "first": 1.66,
+    "total": 4.61,
+    "duration": 5.46,
+    "peak": 32603,
+    "rms": 8478,
+    "blocks": 6
+  }
+]

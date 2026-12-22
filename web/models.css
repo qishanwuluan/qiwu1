@@ -1,0 +1,55 @@
+/* Keep connection settings inside the existing drawer in both views. */
+#models{min-width:0;padding-top:18px}
+#models .modelTop{min-height:32px}
+#models .modelTop h3{margin:0}
+#models .modelTop button,#currentModel button,#apiPanel #apiRelease,#apiPanel #apiForget{
+ color:#efacc0;border:0;padding:4px;font-size:13px
+}
+#models .modelTop button:hover,#apiPanel #apiForget:hover,#currentModel button:hover{color:#fff1e5}
+#currentModel{margin:11px 0 5px;display:flex;align-items:center;gap:9px;color:#edd2d8;min-height:31px}
+#currentModel i{width:7px;height:7px;flex:none;border-radius:50%;background:#dbaf87}
+body[data-status=ready] #currentModel i{background:#96deb1;box-shadow:0 0 7px #65e9995e}
+body[data-status=error] #currentModel i{background:#fb7891}
+#modelState{font-size:13px;line-height:1.65;font-weight:500;overflow-wrap:anywhere;flex:1}
+#connection span{display:block;white-space:nowrap;max-width:min(28vw,400px);overflow:hidden;text-overflow:ellipsis}
+#models .machine{display:flex;align-items:center;gap:17px;flex-wrap:wrap;min-height:32px;font-size:14px}
+#models .machine label{display:flex;align-items:center;gap:5px;white-space:nowrap}
+#models .machine input,#apiPanel input[type=checkbox]{margin:0;flex:none}
+#models .machine button {margin-left:auto;font-size:13px;padding:6px 9px;border-radius:2px}
+#models.usingApi .machine label{color:#c3a9b5}
+#apiPanel{border-top:1px solid #623246;margin-top:16px;padding-top:16px;font-size:14px}
+#apiPanel small{display:block;margin:6px 0;line-height:1.5;color:#cfb5bf}
+#apiPanel em{color:#c797ab;font:12px var(--sans,sans-serif);letter-spacing:.25px}
+#apiPanel label:not(.row){display:block;color:#f5dbe2;line-height:1.5;padding:6px 0 4px}
+#apiPanel label.row{padding:6px 0;line-height:1.5;min-height:30px}
+#apiPanel label.row em{margin-left:auto}
+#apiPanel input:not([type=checkbox]),#apiPanel select{
+ width:100%;min-width:0;border:1px solid #714356;border-radius:3px;padding:8px 10px;background:#170e15;color:#fae5e5;font:14px/1.45 var(--sans,sans-serif)
+}
+#apiPanel input:not([type=checkbox]):focus,#apiPanel select:focus{outline:none;border-color:#ef84a2;box-shadow:0 0 0 2px #f66a961c}
+#apiPanel input::placeholder{color:#ae919e}
+#apiPanel select{width:auto;padding:6px 8px;max-width:64%;font-size:13px;background:#321b28}
+#apiPanel .apiEntry{display:flex;gap:7px;margin-bottom:5px}
+#apiPanel #apiChoices{width:100%;max-width:100%;margin:2px 0 7px}
+#apiPanel button{border-radius:2px;padding:7px 12px}
+#apiPanel .apiNote{font-size:12px;line-height:1.65;margin:7px 0 11px;color:#e2c5b7;background:#71344730;border-left:2px solid #c26280;padding:7px 10px}
+#apiButtons{display:flex;justify-content:space-between;gap:8px}
+#apiButtons #apiApply{background:#e35c88;border-color:#e35c88;color:#201017;flex:1;font-weight:700}
+#apiButtons #apiApply:hover{background:#fa83a3}
+#apiStatus{color:#d7b9c6;min-height:22px;font-size:13px;line-height:1.6;margin:9px 0 -4px;overflow-wrap:anywhere}
+#apiStatus[data-kind=good]{color:#aee2c4}
+#apiStatus[data-kind=error]{color:#ff9aac}
+#models button:disabled{cursor:wait;opacity:.6}
+@media(max-width:760px){
+ #connection span{max-width:62vw}
+}
+@media(max-width:445px){
+ #prefs{padding-left:15px;padding-right:15px}
+ #models .machine{gap:10px;font-size:13px}
+ #apiPanel label.row{font-size:13px}
+ #apiPanel .apiEntry button,#apiPanel #apiButtons button{padding:7px 8px;font-size:13px}
+ #models #apiPanel select{padding:6px;max-width:60%}
+ #models #apiPanel #apiChoices{max-width:100%}
+ #apiButtons{gap:6px}
+ #apiPanel input:not([type=checkbox]){font-size:16px}
+}

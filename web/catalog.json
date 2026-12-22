@@ -1,0 +1,506 @@
+{
+ "1": {
+  "id": 1,
+  "name": "放声狂笑",
+  "hint": "笑死我了",
+  "face": 48,
+  "kind": "pose",
+  "ms": 500,
+  "loops": 3
+ },
+ "2": {
+  "id": 2,
+  "name": "鞠躬问好",
+  "hint": "初次见面",
+  "face": 33,
+  "kind": "pose",
+  "ms": 1430,
+  "loops": 1
+ },
+ "3": {
+  "id": 3,
+  "name": "举杯",
+  "hint": "干杯",
+  "face": 35,
+  "kind": "pose",
+  "ms": 1370,
+  "loops": 1
+ },
+ "4": {
+  "id": 4,
+  "name": "高举庆祝",
+  "hint": "为胜利欢呼",
+  "face": 48,
+  "kind": "pose",
+  "ms": 2000,
+  "loops": 1
+ },
+ "5": {
+  "id": 5,
+  "name": "探出酒杯",
+  "hint": "杯子先出来",
+  "face": 35,
+  "kind": "sticker",
+  "ms": 1620,
+  "loops": 1
+ },
+ "6": {
+  "id": 6,
+  "name": "跃起碰杯",
+  "hint": "跳起来碰杯",
+  "face": 48,
+  "kind": "pose",
+  "ms": 3430,
+  "loops": 1
+ },
+ "7": {
+  "id": 7,
+  "name": "轻抿",
+  "hint": "抿一口",
+  "face": 35,
+  "kind": "pose",
+  "ms": 1250,
+  "loops": 1
+ },
+ "8": {
+  "id": 8,
+  "name": "慢慢品尝",
+  "hint": "慢慢品一口",
+  "face": 37,
+  "kind": "pose",
+  "ms": 3290,
+  "loops": 1
+ },
+ "9": {
+  "id": 9,
+  "name": "呛了一口",
+  "hint": "你呛到了吗",
+  "face": 40,
+  "kind": "sticker",
+  "ms": 3580,
+  "loops": 1
+ },
+ "10": {
+  "id": 10,
+  "name": "仰头饮下",
+  "hint": "仰头喝",
+  "face": 36,
+  "kind": "pose",
+  "ms": 2620,
+  "loops": 1
+ },
+ "11": {
+  "id": 11,
+  "name": "被辣到",
+  "hint": "这酒好辣",
+  "face": 40,
+  "kind": "sticker",
+  "ms": 2930,
+  "loops": 1
+ },
+ "12": {
+  "id": 12,
+  "name": "后仰畅饮",
+  "hint": "一饮而尽",
+  "face": 36,
+  "kind": "pose",
+  "ms": 3500,
+  "loops": 1
+ },
+ "13": {
+  "id": 13,
+  "name": "醉后趴下",
+  "hint": "喝趴下了",
+  "face": 44,
+  "kind": "sticker",
+  "ms": 4330,
+  "loops": 1
+ },
+ "14": {
+  "id": 14,
+  "name": "歪头摊手",
+  "hint": "你猜猜",
+  "face": 36,
+  "kind": "pose",
+  "ms": 580,
+  "loops": 2
+ },
+ "15": {
+  "id": 15,
+  "name": "笑着摊手",
+  "hint": "这可难不倒你",
+  "face": 38,
+  "kind": "pose",
+  "ms": 580,
+  "loops": 2
+ },
+ "16": {
+  "id": 16,
+  "name": "晕乎乎摊手",
+  "hint": "你也迷糊了吗",
+  "face": 45,
+  "kind": "pose",
+  "ms": 580,
+  "loops": 2
+ },
+ "17": {
+  "id": 17,
+  "name": "指向你",
+  "hint": "被你发现了",
+  "face": 35,
+  "kind": "pose",
+  "ms": 330,
+  "loops": 4
+ },
+ "18": {
+  "id": 18,
+  "name": "得意双指",
+  "hint": "你猜对了",
+  "face": 48,
+  "kind": "pose",
+  "ms": 330,
+  "loops": 4
+ },
+ "19": {
+  "id": 19,
+  "name": "晕眩双指",
+  "hint": "晕头转向",
+  "face": 45,
+  "kind": "pose",
+  "ms": 330,
+  "loops": 4
+ },
+ "20": {
+  "id": 20,
+  "name": "扑倒在桌",
+  "hint": "我先趴一会",
+  "face": 41,
+  "kind": "sticker",
+  "ms": 1370,
+  "loops": 1
+ },
+ "21": {
+  "id": 21,
+  "name": "拍桌低头",
+  "hint": "我认输",
+  "face": 39,
+  "kind": "sticker",
+  "ms": 1540,
+  "loops": 1
+ },
+ "22": {
+  "id": 22,
+  "name": "双手捂嘴",
+  "hint": "捂住嘴",
+  "face": 40,
+  "kind": "sticker",
+  "ms": 1000,
+  "loops": 1
+ },
+ "23": {
+  "id": 23,
+  "name": "怪诞变身",
+  "hint": "来个怪诞变身",
+  "face": 43,
+  "kind": "sticker",
+  "ms": 4960,
+  "loops": 1
+ },
+ "24": {
+  "id": 24,
+  "name": "黑色喷泉",
+  "hint": "表演黑色喷泉",
+  "face": 43,
+  "kind": "sticker",
+  "ms": 1000,
+  "loops": 1
+ },
+ "25": {
+  "id": 25,
+  "name": "侧脸沉思",
+  "hint": "容我想想",
+  "face": 42,
+  "kind": "sticker",
+  "ms": 830,
+  "loops": 2
+ },
+ "26": {
+  "id": 26,
+  "name": "幸福点头",
+  "hint": "好幸福",
+  "face": 38,
+  "kind": "pose",
+  "ms": 540,
+  "loops": 3
+ },
+ "27": {
+  "id": 27,
+  "name": "侧脸偷看",
+  "hint": "偷偷看我",
+  "face": 36,
+  "kind": "sticker",
+  "ms": 830,
+  "loops": 2
+ },
+ "28": {
+  "id": 28,
+  "name": "腼腆低头",
+  "hint": "你脸红了",
+  "face": 46,
+  "kind": "pose",
+  "ms": 540,
+  "loops": 3
+ },
+ "29": {
+  "id": 29,
+  "name": "摇摆欢呼",
+  "hint": "一起跳舞",
+  "face": 48,
+  "kind": "pose",
+  "ms": 960,
+  "loops": 2
+ },
+ "30": {
+  "id": 30,
+  "name": "窃窃私语",
+  "hint": "告诉你个秘密",
+  "face": 36,
+  "kind": "sticker",
+  "ms": 180,
+  "loops": 5
+ },
+ "31": {
+  "id": 31,
+  "name": "摊开手介绍",
+  "hint": "介绍一下自己",
+  "face": 33,
+  "kind": "pose",
+  "ms": 750,
+  "loops": 2
+ },
+ "32": {
+  "id": 32,
+  "name": "闭眼邀请",
+  "hint": "请带路",
+  "face": 38,
+  "kind": "pose",
+  "ms": 960,
+  "loops": 2
+ },
+ "33": {
+  "id": 33,
+  "name": "微笑眨眼",
+  "hint": "你好呀",
+  "face": 33,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "34": {
+  "id": 34,
+  "name": "专注对视",
+  "hint": "看着我",
+  "face": 34,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "35": {
+  "id": 35,
+  "name": "含笑注视",
+  "hint": "你真贴心",
+  "face": 35,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "36": {
+  "id": 36,
+  "name": "眯眼坏笑",
+  "hint": "逗你玩",
+  "face": 36,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "37": {
+  "id": 37,
+  "name": "微醺浅笑",
+  "hint": "有点微醺",
+  "face": 37,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "38": {
+  "id": 38,
+  "name": "闭眼笑",
+  "hint": "开心呀",
+  "face": 38,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "39": {
+  "id": 39,
+  "name": "垂眼心疼",
+  "hint": "我有点难过",
+  "face": 39,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "40": {
+  "id": 40,
+  "name": "惊讶",
+  "hint": "没想到吧",
+  "face": 40,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "41": {
+  "id": 41,
+  "name": "低落",
+  "hint": "有点失落",
+  "face": 41,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "42": {
+  "id": 42,
+  "name": "不高兴",
+  "hint": "我生气了",
+  "face": 42,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "43": {
+  "id": 43,
+  "name": "阴影凝视",
+  "hint": "阴森地看我",
+  "face": 43,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "44": {
+  "id": 44,
+  "name": "困倦",
+  "hint": "好困",
+  "face": 44,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "45": {
+  "id": 45,
+  "name": "紧张冒汗",
+  "hint": "好紧张",
+  "face": 45,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "46": {
+  "id": 46,
+  "name": "害羞",
+  "hint": "我喜欢你",
+  "face": 46,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "47": {
+  "id": 47,
+  "name": "目瞪口呆",
+  "hint": "目瞪口呆",
+  "face": 47,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "48": {
+  "id": 48,
+  "name": "开怀大笑",
+  "hint": "哈哈哈",
+  "face": 48,
+  "kind": "face",
+  "ms": 2000,
+  "loops": 1
+ },
+ "49": {
+  "id": 49,
+  "name": "意外弹起",
+  "hint": "吓我一跳",
+  "face": 40,
+  "kind": "pose",
+  "ms": 1000,
+  "loops": 1
+ },
+ "50": {
+  "id": 50,
+  "name": "得意指自己",
+  "hint": "夸夸自己",
+  "face": 36,
+  "kind": "pose",
+  "ms": 500,
+  "loops": 3
+ },
+ "51": {
+  "id": 51,
+  "name": "探头",
+  "hint": "探个头",
+  "face": 33,
+  "kind": "sticker",
+  "ms": 250,
+  "loops": 5
+ },
+ "52": {
+  "id": 52,
+  "name": "转过身",
+  "hint": "转过身去",
+  "face": 41,
+  "kind": "sticker",
+  "ms": 250,
+  "loops": 5
+ },
+ "53": {
+  "id": 53,
+  "name": "歪头凝视",
+  "hint": "歪个头",
+  "face": 42,
+  "kind": "sticker",
+  "ms": 250,
+  "loops": 5
+ },
+ "54": {
+  "id": 54,
+  "name": "摇滚手势",
+  "hint": "来点摇滚",
+  "face": 48,
+  "kind": "sticker",
+  "ms": 1000,
+  "loops": 1
+ },
+ "55": {
+  "id": 55,
+  "name": "抛杯",
+  "hint": "抛杯子",
+  "face": 36,
+  "kind": "sticker",
+  "ms": 790,
+  "loops": 2
+ },
+ "56": {
+  "id": 56,
+  "name": "弹扁",
+  "hint": "变成小饼",
+  "face": 40,
+  "kind": "sticker",
+  "ms": 1000,
+  "loops": 1
+ }
+}

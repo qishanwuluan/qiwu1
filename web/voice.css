@@ -1,0 +1,47 @@
+#editor #mic,#editor #replay{color:#e8bcc9;width:32px;height:33px;justify-content:center;padding:0;border-radius:50%;flex:none;background:transparent}
+#editor #mic{background:#553442;border:1px solid #906174}
+#editor #mic svg,#editor #replay svg{width:19px;height:19px;stroke-width:1.7;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round}
+#editor #mic:hover,#editor #replay:hover,#editor #mic.recording{color:#2c1621;background:#e8a2b5}
+#editor #mic.recording{box-shadow:0 0 0 4px #ec9aab30}
+#editor #replay.live{color:#ffc0d4;background:#723d54}
+#editor #replay.live svg{width:11px;height:11px;visibility:hidden}
+#editor #replay.live:before{position:absolute;content:"";width:11px;height:11px;border-radius:2px;background:currentColor}
+#voiceState{max-width:73%}
+#editor #call{display:grid;place-items:center;color:#ffe0e5;background:#623947;border:1px solid #ad6a80;width:33px;height:33px;flex:none;border-radius:50%;padding:0}
+#editor #call svg{width:17px;height:17px;stroke:currentColor;stroke-width:1.65;stroke-linejoin:round;fill:none}
+#editor #call:hover,#editor #call[aria-pressed=true]{background:#e89ab1;color:#2c1621}
+#call[aria-pressed=true] svg{transform:rotate(135deg)}
+#callBar:not([hidden]){display:flex;align-items:center;gap:8px;padding:4px 0 6px;font-size:12px;color:#f2cfda;min-width:0}
+#callBar i{width:7px;height:7px;background:#a3dfc3;border-radius:50%;box-shadow:0 0 7px #a3dfc344}
+#callBar[data-phase=speaking] i{background:#f9c278}
+#room.listening #feeling svg{fill:#fff0c4;stroke:#ffc681;filter:drop-shadow(0 0 4px #f2876880)}
+#room.listening ~ #caption #emotion{color:#ffe2b9}
+#bar #room.listening #feeling svg{fill:#fff0c4;stroke:#ffc681}
+#bar #room.listening ~ #caption #audioInfo .levels b{background:#ffd79b}
+#callBar[data-phase=answer] i{background:#d397b3}
+#callLabel{flex:1;overflow:hidden;white-space:nowrap;text-overflow:ellipsis}
+#callBar #hangup{color:#ffbdcc;background:#522b3c;border:1px solid #9d5266;font-size:12px;padding:2px 9px;border-radius:10px}
+#composer:has(#callBar:not([hidden])) #audioInfo,#editor:has(#call[aria-pressed=true]) #mic{display:none}
+@media(max-width:610px){#editor #call{width:29px;height:29px}#callBar strong{display:none}}
+.voiceExamples{display:flex;gap:8px;margin:8px 0}
+.voiceExamples button{flex:1}
+#disc #track{font-size:13px;max-width:76%;min-width:0;padding:7px}
+#musicNumber{min-width:40px;text-align:right;font-size:12px}
+#prefs .voiceExamples button{padding:7px 3px}
+#audioInfo .levels{display:flex;align-items:center;height:18px;gap:3px}
+.levels b{width:2px;border-radius:2px;background:#eeb0c5;height:13px;transition:transform .08s;transform:scaleY(.18)}
+#talking.origin{filter:url(#inkDisplay) brightness(calc(var(--dim)*1.03)) saturate(.93) drop-shadow(0 0 14px #f479a01a)}
+#portrait.underlay{visibility:hidden}
+#prefs .voicePrefs small{display:block;line-height:1.65}
+#prefs .voicePrefs select{color:#ffe6ec;background:#402230;border:1px solid #966475;padding:5px 12px;border-radius:5px;font:inherit}
+#volumeNum{font-size:12px;min-width:38px}
+#audioInfo{display:flex;align-items:center;gap:8px;color:#eab6c8;font:13px/1.6 var(--sans,sans-serif);margin:2px 0 6px;min-height:24px}
+#quiet{margin-left:auto;color:#f5c6d7;padding:3px 6px;font-size:13px}
+#audioInfo i{width:7px;height:7px;border-radius:50%;background:#f1b5cb;box-shadow:0 0 8px #dd99b3}
+#talking{aspect-ratio:16/9;filter:brightness(calc(var(--dim)*1.03)) saturate(.93)}
+#editor{gap:8px}
+.subtitle{display:block;font-size:.81em;letter-spacing:.3px;line-height:1.55;margin-top:3px;color:#debaca}
+.bubble .subtitle{font-size:.9em;color:inherit;opacity:.8;margin-top:6px}
+#editor{min-width:0}
+@media(max-width:610px){#editor{gap:4px}#editor #send{letter-spacing:0;padding:8px 11px}#editor #send svg{display:none}#audioInfo{font-size:12px}#editor #replay{width:27px}}
+@media(max-height:710px){#line:has(.subtitle){font-size:17px;line-height:1.36;max-height:4.7em}}

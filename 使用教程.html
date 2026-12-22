@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>失乐园后 1.0 · 使用教程</title>
+<link rel="icon" href="web/mark.svg">
+<style>
+:root{color-scheme:dark;--rose:#f6a9bb;--border:#573341;--muted:#c4aeb8;--paper:#fff0e7;--base:#110d12}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse 75% 400px at 65% 0%,#391c2a,transparent),var(--base);color:var(--paper);font:16px/1.85 "Microsoft YaHei UI",sans-serif}
+main,nav,footer{width:min(1150px,91%);margin:auto}
+a{color:var(--rose);text-decoration:none}a:hover{text-decoration:underline}
+nav{padding:19px 0;display:flex;align-items:center;gap:22px;border-bottom:1px solid var(--border);font-size:14px}
+nav a:first-child{margin-right:auto;color:var(--paper);font-size:19px;letter-spacing:3px;white-space:nowrap}
+nav img{vertical-align:middle;width:26px;margin-right:7px}
+header{padding:42px 0 36px;display:grid;grid-template-columns:0.88fr 1.12fr;gap:40px;align-items:center}
+h1,h2,h3{font-family:"STZhongsong","SimSun",serif;line-height:1.4;letter-spacing:.06em;margin:0 0 14px}
+h1{font-size:clamp(34px,3.1vw,54px)}h2{font-size:29px}h3{color:var(--rose);font-size:21px}
+p{margin:10px 0 16px;color:#dacbd1}
+strong{color:#ffe3d9}small,figcaption,footer{font-size:14px;color:var(--muted)}
+.eyebrow{letter-spacing:3px;font-size:13px;color:var(--rose);margin-bottom:14px}
+.cta{display:inline-block;color:#240b16;background:var(--rose);font-weight:bold;padding:8px 21px;margin:6px 14px 5px 0;border-radius:3px}
+figure{margin:0}figure img{display:block;width:100%;border:1px solid var(--border);border-radius:5px}
+figcaption{text-align:center;margin-top:8px}
+section{padding:33px 0 37px;border-top:1px solid var(--border);scroll-margin:10px}
+h2 i{font:italic 25px Georgia,serif;color:var(--rose);margin-right:16px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin:19px 0}
+article{border-top:2px solid #b8647d;background:linear-gradient(#2e1b24,#1a1117);padding:21px 22px 8px}
+article p{font-size:15px}
+kbd,code{background:#2b1b24;border:1px solid var(--border);border-radius:4px;padding:3px 6px;color:#ffd2de;font:15px/1.8 Consolas,"Microsoft YaHei",monospace;overflow-wrap:anywhere}
+kbd{display:inline-block;min-width:40px;margin-right:9px;text-align:center;line-height:1.4}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center}
+.tip{border-left:3px solid #bc6d82;background:#271721;padding:11px 18px;color:#ecc7d2;font-size:15px}
+li{margin:7px 0}ol{padding-left:1.5em}li::marker{color:var(--rose)}
+details{border-bottom:1px solid #36242e;padding:12px 4px}summary{cursor:pointer;color:#ffe2db}
+footer{border-top:1px solid var(--border);padding:20px 0 40px}
+footer a{float:right}
+button{color:var(--muted);border:1px solid var(--border);padding:8px 15px;background:transparent;margin:0 4px 10px 0;font:inherit;border-radius:4px;cursor:pointer}
+button[aria-pressed=true]{color:var(--paper);background:#6a2a42;border-color:#bd6887}
+@media(max-width:850px){header,.grid,.split{grid-template-columns:1fr;gap:16px}header{padding:26px 0}nav{gap:8px 16px;flex-wrap:wrap}nav a:first-child{width:100%}h2{font-size:25px}article{padding:14px 17px 0}.split figure{order:2}section{padding:25px 0}}
+</style>
+<nav id="top"><a href="#top"><img src="web/mark.svg" alt="">失乐园后 <small>1.0</small></a><a href="#start">安装</a><a href="#voice">通话</a><a href="#stage">互动与记忆</a><a href="#model">模型与 API</a><a href="#help">排错</a></nav>
+<main>
+<header>
+<div><div class="eyebrow">万魔殿　✦　使用教程</div>
+<h1>今晚，和梵聊一会儿</h1>
+<p>从「失乐园」结局后的酒吧开始。第一次来，先试试本机 4B 模型和日语语音。输入中文，就能看到她的日语回答和中文字幕。</p>
+<a class="cta" href="#start">第一次使用　↓</a><a href="http://127.0.0.1:18857/" target="_blank" rel="noopener">已启动，进入酒吧 ↗</a>
+<p><small>Windows x64　·　内置 Python 与模型　·　可离线聊天</small></p>
+</div>
+<figure><a href="实测截图/01_酒吧.png" target="_blank"><img src="实测截图/01_酒吧.png" alt="失乐园后 1.0 沉浸酒吧首页"></a><figcaption>点击任意实机图可查看原图</figcaption></figure>
+</header>
+<section id="start">
+<h2><i>01</i>第一次开门</h2>
+<div class="grid">
+<article><h3>全部解压</h3><p>在资源管理器里右键 ZIP，选择「全部解压」，建议解压到 <code>D:\Games</code> 等短路径。请保留完整文件夹。若旧版正在运行，先在旧版设置底部关闭本地服务。</p></article>
+<article><h3>运行安装助手</h3><p>双击 <strong>01_安装助手.cmd</strong>，直接回车选择 1 便携使用。等待文件核验完成，按提示选择是否创建桌面快捷方式和立即启动。以后无需重复安装。</p></article>
+<article><h3>发出第一句话</h3><p>以后双击 <strong>启动失乐园后.cmd</strong>。等左下角显示「本地在线」，输入「我回来了，今天过得怎么样？」按 Enter 发送。Shift + Enter 可以换行。</p></article>
+</div>
+<p class="tip">如果希望另存一份程序，选 2 并输入新的空文件夹。目标盘需要再留约 6 GiB 空间。选 3 只检查文件和运行环境。选择便携模式后，请保留原解压目录。</p>
+<details><summary>从 V15 或更早版本接着聊</summary><p>在原来的 Windows 账户、同一个浏览器配置中打开 <code>http://127.0.0.1:18857/</code>。第一次打开时，依次查找 V15、V14、V13、V12.1、V12，沿用首个有记录的版本。恢复长期记忆后再读取记忆与日记。旧版文件保留，API 密钥和发送权限需要在 1.0 重新设置。</p></details>
+</section>
+<section id="voice">
+<h2><i>02</i>听她说话，也可以直接开口</h2>
+<div class="split">
+<div><p>点右上角齿轮，选「语音与浮字」。先点「轻笑」或「撒娇」试听。首次加载模型可能需要一些时间。文字聊天与试听都无需麦克风。</p>
+<p><kbd>F6</kbd>重听上一句，播放中再按停止。<br><kbd>F7</kbd>单次录音，再按一次结束。<br><kbd>F8</kbd>连续通话，停顿后自动发送，讲话可以打断。<br><kbd>Esc</kbd>取消录音或挂断通话。</p>
+<p>首次录音需允许浏览器访问麦克风。切到其他标签页会结束通话。建议戴耳机，使用默认的「整句 · 音质优先」。若想更早听到声音，可改为「流式 · 稳定缓冲」。</p></div>
+<figure><a href="实测截图/02_头边浮字.png" target="_blank"><img src="实测截图/02_头边浮字.png" alt="说话时头边逐字出现的日语"></a><figcaption>在「浮字内容」中选择日语原文或优先显示中文</figcaption></figure>
+</div>
+<details><summary>查看语音设置实机图</summary><figure><a href="实测截图/06_语音设置.png" target="_blank"><img src="实测截图/06_语音设置.png" alt="语音与浮字设置" loading="lazy"></a></figure></details>
+<details><summary>关联自己安装的原作，使用兼容的原作口型</summary><p>先看语音状态。显示「原作口型」即已识别。显示「基础口型」也能随语音开合。可双击 <strong>02_关联本机原作.cmd</strong>，把游戏文件夹拖入窗口按回车，再关闭本地服务并重启。游戏版本不匹配时继续使用基础口型。若要恢复自动查找，在关联窗口输入 <code>-</code>。</p><p>游戏和原声 DLC 需另行持有。已配置的 DLC 目录可沿用，曲目放置方法见<a href="使用说明.md">详细说明</a>。</p></details>
+</section>
+<section id="stage">
+<h2><i>03</i>两种场景，同一段记忆</h2>
+<div class="split">
+<figure>
+<div id="modes"><button type="button" data-shot="04_虚拟桌面" aria-pressed="true">虚拟桌面</button><button type="button" data-shot="03_表情图鉴" aria-pressed="false">表情图鉴</button></div>
+<a id="large" href="实测截图/04_虚拟桌面.png" target="_blank"><img id="shot" src="实测截图/04_虚拟桌面.png" alt="虚拟桌面"></a>
+</figure>
+<div>
+<p><strong>试一个动作</strong>　切换顶部的「虚拟桌面」或「沉浸酒吧」。打开表情图鉴，选一张动图，点「在场景试演」。也可等她空闲时轻碰脸颊。这两种互动都不会写进记忆。</p>
+<p><strong>留下一件小事</strong>　说「我叫小满，最喜欢桂花乌龙」。打开记忆簿检查「偏好」，识别有误时可以手动编辑。点羽毛笔翻看她的小酒本。</p>
+<p><strong>想安静一会儿</strong>　点心形按钮打开「桌边时光」，选陪坐或安静时段。说「晚安」结束今天的对话。下次回来，试着说「我回来了」。</p>
+</div></div>
+</section>
+<section id="model">
+<h2><i>04</i>换模型，或接入自己的 API</h2>
+<div class="split"><div>
+<p>使用内置模型可跳过本节。推荐 4B，内存紧张时可选「1.7B 轻量」，再点「使用本机」。</p>
+<ol><li>齿轮 → 接入 API。选择兼容 OpenAI Chat Completions 的服务。填写服务地址、密钥和模型名称。远程服务使用 HTTPS。</li>
+<li>点「测试连接」。连接成功后检查对话上下文和共享选项，再点「启用 API」。测试和对话都可能计费。</li>
+<li>想切回本地，点「使用本机」。要移除已保存的密钥，另点「清除配置」。</li></ol>
+</div><figure><a href="实测截图/05_接入模型.png" target="_blank"><img src="实测截图/05_接入模型.png" alt="API 服务地址、密钥与模型名称的输入位置" loading="lazy"></a></figure></div>
+<p class="tip">启用外部服务后，角色设定、当前输入、语音转写和所选上下文会发送到该服务。长期记忆共享、日记和主动聊天调用需要另行开启。语音识别和合成留在本机。</p>
+</section>
+<section id="help">
+<h2><i>05</i>遇到问题</h2>
+<details open><summary>启动后没有出现页面，或打开了旧版</summary><p>确认已全部解压，双击「启动失乐园后.cmd」。若未自动打开网页，手动访问 <a href="http://127.0.0.1:18857/" target="_blank" rel="noopener">本机酒吧</a>。各版共用端口 18857。若仍显示旧版，请在旧版设置中关闭本地服务，再重新启动 1.0。</p></details>
+<details><summary>文件校验失败，或模型无法加载</summary><p>用安装助手选 3 做检查。如有缺失或损坏，请将完整 ZIP 重新解压到新的短路径，勿覆盖旧版。缺少 VC++ 运行库时按助手的微软地址安装 x64 版。未检测到 Vulkan 可使用 CPU，首次生成可能较慢。</p></details>
+<details><summary>没有声音、出现断音或回声</summary><p>只保留一个聊天页面，确认浏览器标签页与系统音量。点击「试听」，检查语言为日语并打开语音。切回整句播放。通话时建议使用耳机，先用 F7 核对转写和麦克风权限。</p></details>
+<details><summary>如何退出、导出或卸载</summary><p>设置底部点「关闭本地服务」释放模型。卸载前可在聊天记录中导出文本，按需清除接口配置，再移除程序文件夹与快捷方式。聊天和记忆保存在浏览器中，导出文本仅供阅读。清除整个本机站点数据可能影响旧版。</p></details>
+</section>
+</main>
+<footer><a href="#top">返回顶部 ↑</a>失乐园后 1.0　·　<a style="float:none" href="使用说明.md">完整操作说明与来源</a>　·　仅供个人非商业学习体验，请勿转发。<br>《酒鬼女神的酒诡》同人项目，后续故事和 AI 演绎均为非官方创作。</footer>
+<script>
+document.querySelectorAll('[data-shot]').forEach(button=>button.addEventListener('click',()=>{
+ document.querySelectorAll('[data-shot]').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
+ const img=document.getElementById('shot');
+ img.src='实测截图/'+button.dataset.shot+'.png';
+ img.alt=button.textContent;
+ document.getElementById('large').href=img.src
+}));
+</script>
+</html>
