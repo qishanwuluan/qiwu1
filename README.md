@@ -34,13 +34,13 @@
 
 ## 源码与下载
 
-- **完整整合包**　见本仓库的 [Releases](https://github.com/qishanwuluan/qiwu1/releases)。安装包 `失乐园后-1.0.zip` 共 5,200,318,855 字节，超过 GitHub 单个附件 2 GB 的限制，因此拆成 3 个分卷：`失乐园后-1.0.zip.001`、`失乐园后-1.0.zip.002`、`失乐园后-1.0.zip.003`。把三个文件下载到同一文件夹后，用 7-Zip 打开 `.001` 解压即可；也可以执行下面的命令合并成一个 zip 再解压：
+- **完整整合包**　见本仓库的 [Releases](https://github.com/qishanwuluan/qiwu1/releases)。安装包 `失乐园后-1.0.zip` 共 5,200,318,855 字节，拆成 9 个分卷放到 Release：`AfterParadise-1.0.zip.001` ～ `AfterParadise-1.0.zip.009`（前 8 个各 600,000,000 字节，第 9 个 400,318,855 字节；GitHub 附件名不支持中文，所以分卷用英文名，合出来的文件仍是 `失乐园后-1.0.zip`）。把 9 个文件下载到同一文件夹后，用 7-Zip 打开 `AfterParadise-1.0.zip.001` 解压即可；也可以执行下面的命令合并成一个 zip 再解压：
 
   ```bat
-  copy /b 失乐园后-1.0.zip.001+失乐园后-1.0.zip.002+失乐园后-1.0.zip.003 失乐园后-1.0.zip
+  copy /b AfterParadise-1.0.zip.001+AfterParadise-1.0.zip.002+AfterParadise-1.0.zip.003+AfterParadise-1.0.zip.004+AfterParadise-1.0.zip.005+AfterParadise-1.0.zip.006+AfterParadise-1.0.zip.007+AfterParadise-1.0.zip.008+AfterParadise-1.0.zip.009 失乐园后-1.0.zip
   ```
 
-  合并后完整包的 SHA-256：`04f8ac74ea5969ab613555fae172cbd6c1b75ac434290a2b998dcf914d023469`。解压后双击 `01_安装助手.cmd`，选择「便携运行」或「独立安装」，以后双击 `启动失乐园后.cmd` 即可；图文步骤见包内 `使用教程.html`。
+  各分卷及合并后完整包的 SHA-256 见 Release 页面（另附 `AfterParadise-1.0.zip.sha256.txt`）。解压后双击 `01_安装助手.cmd`，选择「便携运行」或「独立安装」，以后双击 `启动失乐园后.cmd` 即可；图文步骤见包内 `使用教程.html`。
 - **源码**　仓库根目录就是 1.0 的源码与配套资源：`app.py`、`engine.py`、`provider.py`、`speech.py`、`web/`、`voice/`、`tests/`、`art/`、`portraits/` 等。为控制仓库体积，`runtime/`（Qwen3 4B / 1.7B / bge 模型与 llama.cpp 运行库）、`voice/python/`（内置 Python）、`voice/models/`、`voice/vendor/` 没有放进仓库，直接从 Release 的完整包中获取即可；把仓库文件覆盖进完整包目录即可运行与调试源码。
 - **验证记录**　见 [`失乐园后-1.0-验证记录.md`](失乐园后-1.0-验证记录.md)。
 
