@@ -15,14 +15,25 @@ static class Program
 {
     internal const string BaseUrl = "http://127.0.0.1:18857";
     internal const string IdUrl = "http://127.0.0.1:18857/id";
-    internal const string AppTitle = "失乐园后 1.0";
+    internal static string AppTitle = "失乐园后 1.0";
     internal static string AppDir;
     internal static bool StartedServer = false;
+
+    internal static bool HasLocalChatModel()
+    {
+        try
+        {
+            return File.Exists(Path.Combine(AppDir, @"runtime\Qwen3-4B-Instruct-2507-Q4_K_M.gguf")) ||
+                   File.Exists(Path.Combine(AppDir, @"runtime\Qwen3-1.7B-Q4_K_M.gguf"));
+        }
+        catch { return true; }
+    }
 
     [STAThread]
     static int Main(string[] args)
     {
         AppDir = AppDomain.CurrentDomain.BaseDirectory;
+        if (!HasLocalChatModel()) AppTitle = "失乐园后 1.0 轻量版";
         Application.EnableVisualStyles();
         Application.SetCompatibleTextRenderingDefault(false);
 

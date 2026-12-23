@@ -28,21 +28,23 @@
 
 ## 本地运行与隐私
 
-- **本机模式**　使用 Qwen3 4B，也提供 1.7B 轻量选项。文字对话、语音识别和日语合成都可以在本机完成。语音起播时间随硬件、句长和播放方式变化。
+- **本机模式**　完整版自带 Qwen3 4B，也提供 1.7B 轻量选项，文字对话、语音识别和日语合成都可以在本机完成；语音起播时间随硬件、句长和播放方式变化。轻量版（见下方下载）不附带对话大模型，语音识别、日语合成与记忆检索仍在本机运行，文字对话需接入外部 API 或补装 Qwen3 模型包。
+- **轻量模式自动识别**　启动时若 `runtime\` 中没有 Qwen3 对话模型，界面左下角显示「未配置对话模型 · 点击设置」，设置面板隐藏本机模型选项并引导接入外部 API（`/api/status` 的 `local` 字段为空数组），独立窗口标题显示「失乐园后 1.0 轻量版」；放入模型包后重启即恢复本地模型。
 - **聊天与记忆**　保存在当前浏览器的本机站点数据中（独立窗口保存在 `%LOCALAPPDATA%\NightTalk\AppWindow\WebView2`，与浏览器里的旧存档互不相通；旧存档可用 `失乐园后.exe --browser` 或 `启动失乐园后.cmd` 继续访问）。开始新对话会保留长期记忆，清空记忆簿需单独操作。
 - **可选的外部模型**　支持兼容 OpenAI Chat Completions 的接口。启用后，角色设定、当前输入（含语音转写）和选定的上下文会发送到所选服务。共享相关记忆、允许日记和主动聊天调用接口均需另行开启。
 
 ## 源码与下载
 
-- **独立安装包（推荐）**　见 [Release v1.0-installer](https://github.com/qishanwuluan/qiwu1/releases/tag/v1.0-installer)。把 `AfterParadise-1.0-Setup.exe` 与全部 `AfterParadise-1.0-Setup-1.bin` ～ `AfterParadise-1.0-Setup-11.bin`（共 12 个文件，约 5.61 GB）下载到同一文件夹，双击 `AfterParadise-1.0-Setup.exe` 按中文向导安装即可：默认装到 `%LOCALAPPDATA%\Programs\失乐园后 1.0`，无需管理员权限，可自选目录，自动创建开始菜单项、桌面快捷方式（可选）和卸载程序；安装完成后双击桌面或开始菜单里的「失乐园后 1.0」（`失乐园后.exe`）即可启动——以**独立桌面窗口**运行，不再打开浏览器，也没有命令行窗口；关闭窗口时本地服务会自动停止并释放模型内存。独立窗口基于系统自带的 WebView2 运行时，若系统缺少或初始化失败会自动回退到默认浏览器并弹窗提示，也可以运行 `失乐园后.exe --browser` 强制使用浏览器。安装前需接受二创 / 非商业声明，各文件 SHA-256 见 Release 页面（另附 `AfterParadise-1.0-Setup-SHA256SUMS.txt`）。
-- **完整整合包（压缩包分卷版）**　见 [Release v1.0](https://github.com/qishanwuluan/qiwu1/releases/tag/v1.0)，内容与安装包版一致，只是不含无窗口启动器。安装包 `失乐园后-1.0.zip` 共 5,200,318,855 字节，拆成 9 个分卷放到 Release：`AfterParadise-1.0.zip.001` ～ `AfterParadise-1.0.zip.009`（前 8 个各 600,000,000 字节，第 9 个 400,318,855 字节；GitHub 附件名不支持中文，所以分卷用英文名，合出来的文件仍是 `失乐园后-1.0.zip`）。把 9 个文件下载到同一文件夹后，用 7-Zip 打开 `AfterParadise-1.0.zip.001` 解压即可；也可以执行下面的命令合并成一个 zip 再解压：
+- **轻量版（不含本地对话模型，可选）**　见 [Release v1.0-lite](https://github.com/qishanwuluan/qiwu1/releases/tag/v1.0-lite)。与完整版功能相同，只去掉了 Qwen3 4B / 1.7B 对话模型（约 3.44 GB）：语音识别、日语合成、记忆检索仍在本地运行，文字对话接入 OpenAI 兼容 API（Ollama、LM Studio 或云端服务等）。把 `AfterParadise-1.0-Lite-Setup.exe` 与 `AfterParadise-1.0-Lite-Setup-1.bin` ～ `AfterParadise-1.0-Lite-Setup-5.bin`（共 6 个文件，约 2.25 GB）下载到同一文件夹后双击安装，默认装到 `%LOCALAPPDATA%\Programs\失乐园后 1.0 轻量版`（安装后约 3.12 GB）；与完整版目录、开始菜单项各自独立，但共用本机 18857 端口，请不要同时运行。之后想离线用本地对话，可下载同页的 Qwen3 模型包（`AfterParadise-1.0-Models-Qwen3.zip.001` ～ `.007`，7 个分卷约 3.36 GB），用 7-Zip 打开 `.001` 解压出 `Qwen3-4B-Instruct-2507-Q4_K_M.gguf` 与 `Qwen3-1.7B-Q4_K_M.gguf` 放进轻量版安装目录的 `runtime\` 后重启即可，无需重装、存档保留；删掉这两个模型文件再重启即回到轻量模式。各文件 SHA-256 见 Release 页面（另附 `AfterParadise-1.0-Lite-Setup-SHA256SUMS.txt` 与 `AfterParadise-1.0-Models-Qwen3-SHA256SUMS.txt`）。
+- **独立安装包（完整版，推荐）**　见 [Release v1.0-installer](https://github.com/qishanwuluan/qiwu1/releases/tag/v1.0-installer)。本包为完整版，已自带 Qwen3 4B / 1.7B 两个本地对话模型，离线可用；把 `AfterParadise-1.0-Setup.exe` 与全部 `AfterParadise-1.0-Setup-1.bin` ～ `AfterParadise-1.0-Setup-11.bin`（共 12 个文件，约 5.61 GB）下载到同一文件夹，双击 `AfterParadise-1.0-Setup.exe` 按中文向导安装即可：默认装到 `%LOCALAPPDATA%\Programs\失乐园后 1.0`，无需管理员权限，可自选目录，自动创建开始菜单项、桌面快捷方式（可选）和卸载程序；安装完成后双击桌面或开始菜单里的「失乐园后 1.0」（`失乐园后.exe`）即可启动——以**独立桌面窗口**运行，不再打开浏览器，也没有命令行窗口；关闭窗口时本地服务会自动停止并释放模型内存。独立窗口基于系统自带的 WebView2 运行时，若系统缺少或初始化失败会自动回退到默认浏览器并弹窗提示，也可以运行 `失乐园后.exe --browser` 强制使用浏览器。安装前需接受二创 / 非商业声明，各文件 SHA-256 见 Release 页面（另附 `AfterParadise-1.0-Setup-SHA256SUMS.txt`）。2026-12-23 重编版更新了本地对话模型检测（缺少模型时自动切换为轻量模式），`Setup.exe`、`-10.bin`、`-11.bin` 三个附件有变化，其余分卷不变。
+- **完整整合包（压缩包分卷版）**　见 [Release v1.0](https://github.com/qishanwuluan/qiwu1/releases/tag/v1.0)，是早期的手动解压版本（不含独立窗口启动器与轻量版适配）。安装包 `失乐园后-1.0.zip` 共 5,200,318,855 字节，拆成 9 个分卷放到 Release：`AfterParadise-1.0.zip.001` ～ `AfterParadise-1.0.zip.009`（前 8 个各 600,000,000 字节，第 9 个 400,318,855 字节；GitHub 附件名不支持中文，所以分卷用英文名，合出来的文件仍是 `失乐园后-1.0.zip`）。把 9 个文件下载到同一文件夹后，用 7-Zip 打开 `AfterParadise-1.0.zip.001` 解压即可；也可以执行下面的命令合并成一个 zip 再解压：
 
   ```bat
   copy /b AfterParadise-1.0.zip.001+AfterParadise-1.0.zip.002+AfterParadise-1.0.zip.003+AfterParadise-1.0.zip.004+AfterParadise-1.0.zip.005+AfterParadise-1.0.zip.006+AfterParadise-1.0.zip.007+AfterParadise-1.0.zip.008+AfterParadise-1.0.zip.009 失乐园后-1.0.zip
   ```
 
   各分卷及合并后完整包的 SHA-256 见 Release 页面（另附 `AfterParadise-1.0.zip.sha256.txt`）。解压后双击 `01_安装助手.cmd`，选择「便携运行」或「独立安装」，以后双击 `启动失乐园后.cmd` 即可；图文步骤见包内 `使用教程.html`。
-- **源码**　仓库根目录就是 1.0 的源码与配套资源：`app.py`、`engine.py`、`provider.py`、`speech.py`、`web/`、`voice/`、`tests/`、`art/`、`portraits/` 等；独立窗口版启动器（`失乐园后.exe`）的 C# 源码在 [`launcher/`](launcher/README.md)。为控制仓库体积，`runtime/`（Qwen3 4B / 1.7B / bge 模型与 llama.cpp 运行库）、`voice/python/`（内置 Python）、`voice/models/`、`voice/vendor/` 没有放进仓库，直接从 Release 的完整包中获取即可；把仓库文件覆盖进完整包目录即可运行与调试源码。
+- **源码**　仓库根目录就是 1.0 的源码与配套资源：`app.py`、`engine.py`、`provider.py`、`speech.py`、`web/`、`voice/`、`tests/`、`art/`、`portraits/` 等；独立窗口版启动器（`失乐园后.exe`）的 C# 源码在 [`launcher/`](launcher/README.md)。轻量版与完整版共用同一份源码，是否带本地对话模型只取决于程序目录 `runtime\` 里有没有两个 Qwen3 `.gguf` 文件。为控制仓库体积，`runtime/`（Qwen3 4B / 1.7B / bge 模型与 llama.cpp 运行库）、`voice/python/`（内置 Python）、`voice/models/`、`voice/vendor/` 没有放进仓库，直接从 Release 的完整包中获取即可；把仓库文件覆盖进完整包目录即可运行与调试源码。
 - **验证记录**　见 [`失乐园后-1.0-验证记录.md`](失乐园后-1.0-验证记录.md)。
 
 ## 关于本仓库

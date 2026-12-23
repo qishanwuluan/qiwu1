@@ -5,6 +5,18 @@ const ModelLink=(()=>{
  const selectionKey='pandemonium.v16.connection';
  const blank=()=>({baseUrl:'',modelId:'',hasKey:false,stream:true,revision:'',shareMemory:false});
  let saved=blank(),session=null,busy=false,keep=false,revoked=false;
+ let localList=[],localKnown=false; // 轻量版未附带本机对话模型时，localList 为空数组
+ const hasLocal=()=>!localKnown||localList.length>0;
+ function paintLocal(){
+  const on=hasLocal();
+  $('#models').classList.toggle('noLocal',!on);
+  const note=$('#liteNote');if(note)note.hidden=on;
+  for(const radio of all('[name=model]')){
+   const present=!localKnown||localList.includes(radio.value);
+   radio.disabled=!present;
+   const box=radio.closest('label');if(box)box.hidden=!present
+  }
+ }
  const selected=()=>session?saved:null;
  const label=id=>/^(?:[a-z]:[\\/]|\/|\\\\)/i.test(id)?id.split(/[\\/]/).at(-1)||id:id;
  const turn=()=>session?.turn;
@@ -74,7 +86,7 @@ const ModelLink=(()=>{
  }
  function controls(){
   for(const field of all('#models input,#models select,#models button:not(#jumpVoice)'))
-   field.disabled=!!active||busy||!alive;
+   field.disabled=!!active||busy||!alive||(field.name==='model'&&!hasLocal());
   $('#localApply').hidden=!session;
   $('#reconnect').hidden=!!session;
   $('#apiApply').textContent=session?'更新并启用':'启用 API';
@@ -95,6 +107,7 @@ const ModelLink=(()=>{
   return true
  }
  function local(){
+  if(!hasLocal()){result('本版本未附带本地对话模型，请接入外部 API。','error');return}
   if(!idle())return;
   Voice.discard();Voice.stop();interruptAside();
   session=null;revoked=false;persist();
@@ -145,6 +158,11 @@ const ModelLink=(()=>{
   }
  }
  async function init(){
+  try{
+   const st=await (await fetch('/api/status',{cache:'no-store'})).json();
+   if(Array.isArray(st.local)){localList=st.local;localKnown=true}
+  }catch{}
+  paintLocal();
   $('#apiApply').onclick=()=>act('save');
   $('#apiList').onclick=()=>act('list');
   $('#apiTest').onclick=()=>act('test');
@@ -187,7 +205,8 @@ const ModelLink=(()=>{
    else if(prior)result('上次接口配置已失效，已切回本机。');
    else if(saved.modelId)result('已保留配置，点击「启用 API」后才会使用。')
   }catch{result('暂时无法读取接口配置，使用本机模型。','error')}
+  if(!hasLocal()&&!session&&!saved.modelId)result('本版本未附带本地对话模型，请填写服务地址、密钥和模型名称后启用。');
   fill();controls()
  }
- return {init,route,valid,selected,background,turn,local,controls,label}
+ return {init,route,valid,selected,background,turn,local,controls,label,hasLocal}
 })();

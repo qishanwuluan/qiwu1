@@ -22,8 +22,7 @@ BASIC = (
     'voice/game_path.py', 'voice/local.json', 'voice/python/python311._pth',
     *(f'voice/profiles/{name}.npz' for name in ('normal','soft','bright','coy','laugh','tease','air','sweet')),
     'art/base.png', 'art/room.png',
-    'runtime/llama-server.exe', 'runtime/Qwen3-4B-Instruct-2507-Q4_K_M.gguf',
-    'runtime/Qwen3-1.7B-Q4_K_M.gguf', 'runtime/bge-small-zh-v1.5-f16.gguf',
+    'runtime/llama-server.exe', 'runtime/bge-small-zh-v1.5-f16.gguf',
     'voice/python/python.exe', 'voice/python/python311.dll', 'voice/python/python311.zip',
     'voice/worker.py', 'voice/synth.py', 'voice/models/model.int8.onnx',
     'voice/models/tokens.txt', 'voice/models/FEMME-e15.ckpt',
@@ -252,6 +251,10 @@ def main(argv=None):
     print('本机解压位置', ROOT, flush=True)
     for hint in runtime_advice():
         print('提示　' + hint, flush=True)
+    if not any((ROOT / 'runtime' / name).is_file() for name in
+               ('Qwen3-4B-Instruct-2507-Q4_K_M.gguf', 'Qwen3-1.7B-Q4_K_M.gguf')):
+        print('提示　未检测到本地对话模型（轻量版）：请在软件设置中接入外部 API，'
+              '或把 Qwen3 模型包解压到 runtime 目录后重启。', flush=True)
     print('正在检查界面、运行库、语音模型和 56 张动图…', flush=True)
     entries = preflight(ROOT)
     if not entries:

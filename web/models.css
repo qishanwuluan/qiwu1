@@ -17,6 +17,9 @@ body[data-status=error] #currentModel i{background:#fb7891}
 #models .machine input,#apiPanel input[type=checkbox]{margin:0;flex:none}
 #models .machine button {margin-left:auto;font-size:13px;padding:6px 9px;border-radius:2px}
 #models.usingApi .machine label{color:#c3a9b5}
+#models.noLocal .machine,#models.noLocal #reconnect{display:none}
+#liteNote{margin:4px 0 6px;padding:8px 10px;font-size:13px;line-height:1.65;color:#f0cfd8;background:#71344730;border-left:2px solid #c26280}
+#liteNote code{font:12px var(--sans,sans-serif);color:#ffd9e4}
 #apiPanel{border-top:1px solid #623246;margin-top:16px;padding-top:16px;font-size:14px}
 #apiPanel small{display:block;margin:6px 0;line-height:1.5;color:#cfb5bf}
 #apiPanel em{color:#c797ab;font:12px var(--sans,sans-serif);letter-spacing:.25px}

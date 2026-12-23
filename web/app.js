@@ -147,8 +147,9 @@ function controls(){
 function status(state,count){
  stage=state;document.body.dataset.status=state;
  const n=prefs.model==='4b'?'4B':'1.7B';
- const api=ModelLink.selected();
+ const api=ModelLink.selected(),noLocal=!api&&!ModelLink.hasLocal();
  const copy=api?({loading:'检查接口配置…',ready:'API · '+ModelLink.label(api.modelId),error:'API 配置失效 · 点击设置',offline:'服务已关闭'}[state]):
+  noLocal?({loading:'正在检查接口配置…',ready:'未配置对话模型 · 点击设置',error:'未配置对话模型 · 点击设置',offline:'服务已关闭'}[state]):
   ({loading:'正在加载 Qwen3 '+n+'…',ready:'本地在线 · Qwen3 '+n,error:'模型不可用 · 点击设置',offline:'服务已关闭'}[state]);
  $('#connection span').textContent=copy;
  $('#connection').title=api?'当前接口 '+api.baseUrl+' · '+api.modelId:'查看对话模型设置';
@@ -171,6 +172,7 @@ async function poll(){
   const r=await fetch('/api/status',{cache:'no-store'});if(!r.ok)throw Error();
   const s=await r.json();
   if(!alive||version!==pollEpoch)return;
+  if(!ModelLink.hasLocal()){status(s.state==='offline'?'offline':'error',s.gifs);statusTimer=setTimeout(poll,20000);return}
    if(s.model===prefs.model&&s.state==='ready'){
     status('ready',s.gifs);
     if(s.device&&s.device!=='CPU')$('#connection span').textContent+=' · GPU';
@@ -185,7 +187,7 @@ async function poll(){
 async function warm(){
  if(active||!alive)return;
  clearTimeout(statusTimer);++pollEpoch;warmUntil=Date.now()+75000;status('loading');
- if(ModelLink.selected())return poll();
+ if(ModelLink.selected()||!ModelLink.hasLocal())return poll();
  try{
   const r=await post('warm',{model:prefs.model,language:prefs.language});
   if(r.status===403){location.reload();return}
@@ -378,6 +380,7 @@ async function main(){
   $('#drawer').close();status('offline');say('服务已关闭。重新运行「启动失乐园后」即可继续。')
  });
  tick();setInterval(tick,30000);addEventListener('resize',fit);
- lights();mode(prefs.mode);lastClip=last().reaction||33;pose(lastClip,false);redraw();controls();warm();setTimeout(Recall.index,900)
+ lights();mode(prefs.mode);lastClip=last().reaction||33;pose(lastClip,false);redraw();controls();warm();setTimeout(Recall.index,900);
+ if(!ModelLink.hasLocal()&&!ModelLink.selected())say('本版本未附带本地对话模型，请点击左下角接入 API')
 }
 main().catch(e=>{console.error(e);say('页面加载失败，请用启动文件重新打开。')})

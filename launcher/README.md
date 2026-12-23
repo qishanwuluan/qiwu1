@@ -15,6 +15,7 @@
 - WebView2 用户数据目录：`%LOCALAPPDATA%\NightTalk\AppWindow\WebView2`。
 - 关闭窗口时向 `POST /api/exit` 发送带 `X-Session` 的请求，让本地服务正常退出并释放模型内存；若 6 秒内未退出，再结束占用 18857 端口的 python 进程。
 - 若系统缺少 WebView2 运行时导致初始化失败，会自动改用默认浏览器打开并弹窗提示，此时不会停掉本地服务。
+- 窗口标题随本地对话模型自动切换：程序目录 `runtime\` 下存在任一 Qwen3 对话模型（`Qwen3-4B-Instruct-2507-Q4_K_M.gguf` 或 `Qwen3-1.7B-Q4_K_M.gguf`）时标题为「失乐园后 1.0」；两个都不存在（轻量版或未补装模型）时标题为「失乐园后 1.0 轻量版」。
 
 ## 编译
 

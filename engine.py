@@ -15,6 +15,10 @@ ROOT = Path(__file__).resolve().parent
 BIN = ROOT / 'runtime'
 CATALOG=json.loads((ROOT/'web'/'catalog.json').read_text(encoding='utf-8'))
 MODELS = {'4b':'Qwen3-4B-Instruct-2507-Q4_K_M.gguf','1.7b':'Qwen3-1.7B-Q4_K_M.gguf'}
+
+def available_models():
+    """Local chat models actually present in runtime/ (empty in the lite build)."""
+    return [key for key, name in MODELS.items() if (BIN/name).is_file()]
 MOODS = '微笑 温柔 开心 坏笑 害羞 惊讶 得意 心疼 失落 生气 无语 困倦 疑惑 庆祝 狂喜 紧张 认真 微醺 轻笑 气声 撒娇'.split()
 from persona import direct,CHOICE,OLDNAME,BEDTIME,LISTEN,anchor_reply,missing_fact,memory_data
 from atmosphere import scene_prompt,writing,finish_line
@@ -332,7 +336,7 @@ class Engine:
         self.stop_model()
         self.state='loading';self.model=model
         if not (BIN/MODELS[model]).is_file():
-            raise ModelError('缺少本地模型文件，请检查 runtime 目录。')
+            raise ModelError('未找到本地对话模型。请在设置中接入外部 API，或把 Qwen3 模型包放到 runtime 目录后重启。')
         gpu=self.accelerator()
         if gpu and not self.gpu_error:
             try:

@@ -4,7 +4,7 @@ from urllib.parse import urlsplit
 import sys
 from pathlib import Path
 sys.path.insert(0,str(Path(__file__).resolve().parent))
-from engine import Engine,ModelError,MODELS,ROOT
+from engine import Engine,ModelError,MODELS,ROOT,available_models
 from recall import Encoder
 from speech import Speech
 from provider import Provider,ProviderError
@@ -117,7 +117,8 @@ class Page(BaseHTTPRequestHandler):
             s.last=time.monotonic()
             en=s.engine
             return self.send(dict(state=en.state,model=en.model,device=en.device,
-                 gifs=sum(p.exists() for k,p in ASSETS.items() if k.startswith('/gif/'))))
+                 gifs=sum(p.exists() for k,p in ASSETS.items() if k.startswith('/gif/')),
+                 local=available_models()))
         if path in TRACKS:
             track=TRACKS[path]
             if not track.is_file():return self.send({},status=404)
